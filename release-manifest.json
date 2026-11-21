@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "4c4d2d19fdef227b39df700ad4bfa98af176c5286accc3f6965169179ded98e1",
+  "artifact_sha256": "ccd8fc4dc93a9c1765842b5927642a1a3853001f693b2d9c2244632a30dac240",
   "files": [
     {
       "path": ".nojekyll",
@@ -409,8 +409,8 @@
     },
     {
       "path": "assets/images/agnieszka-besz-v2.webp",
-      "bytes": 9492,
-      "sha256": "e344232ba0d1b111a00a91bb396e0f26a70764bb0ed9425118e004e79e279f74"
+      "bytes": 9796,
+      "sha256": "a9dd987df2fb82a029b184853e3b967fbf595d063414358457a2a28bc0cc8ff7"
     },
     {
       "path": "assets/images/ai-makes-building-easy-production-is-hard-editorial-v5-768.webp",
