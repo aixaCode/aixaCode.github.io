@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "ca51e2084626c7cf9cc8b2971c578f527470295aacc4708ffa27fb831540eadf",
+  "artifact_sha256": "7abdee41a68e2ce176107899aa8e0c1839500b8916c6deb37e9b1c96bbdc0732",
   "files": [
     {
       "path": ".nojekyll",
@@ -869,8 +869,8 @@
     },
     {
       "path": "feed.xml",
-      "bytes": 3922,
-      "sha256": "454139b19ba2a5479aa40255d5819d424a3ade42f6544b50a85e8945b2d12277"
+      "bytes": 4343,
+      "sha256": "3368dadbc1b917bde871b31cda6ff5d6c042dcffe00c8b6e4568d4c24002907c"
     },
     {
       "path": "icon-192.png",
@@ -896,6 +896,11 @@
       "path": "posts/ai-makes-building-easy-production-is-hard.html",
       "bytes": 16934,
       "sha256": "1050ecac960fe7d4ff2f45d92eb0498419e5a693ce2fe82cc153d258561dd1c2"
+    },
+    {
+      "path": "posts/automation-should-follow-product-risk.html",
+      "bytes": 11959,
+      "sha256": "b62f85b10dc446595347977e0e626e09c54fd4fe222e02e1cc4c1696af5a13b7"
     },
     {
       "path": "posts/before-you-remove-code-review-name-the-risk.html",
@@ -984,13 +989,13 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 2204,
-      "sha256": "77fb5f8f53c661678974e3bad259fd32680893a97889afd4019f5602e2482ca4"
+      "bytes": 2319,
+      "sha256": "22f8e29bfd0917bc046a9d5b38599a829220a3285c9b74fdfb08adb967cd2512"
     },
     {
       "path": "writing.html",
-      "bytes": 12836,
-      "sha256": "2fef5ed06ca50b5eedccebeaa11260e0c651e63a56da52a6020e391ea070f3bf"
+      "bytes": 13812,
+      "sha256": "d111a6878aa94d06647cd29a2065957f4d3d94e814f7f824441b55f15d334234"
     }
   ]
 }

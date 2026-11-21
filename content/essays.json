@@ -6,6 +6,12 @@
     "published": "2026-08-10"
   },
   {
+    "slug": "automation-should-follow-product-risk",
+    "title": "Automation Should Follow the Product Risk",
+    "description": "Automation should protect the user journeys a product cannot afford to lose, not only the parts that are easiest to test.",
+    "published": "2026-11-21"
+  },
+  {
     "slug": "before-you-remove-code-review-name-the-risk",
     "title": "Before You Remove Code Review, Name the Risk It Controls",
     "description": "Code review controls several different risks. A safer process routes changes to the evidence and human attention they actually need.",
