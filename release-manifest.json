@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "7abdee41a68e2ce176107899aa8e0c1839500b8916c6deb37e9b1c96bbdc0732",
+  "artifact_sha256": "0edf72f6b9dc64a5bee50eff59459a30a90daf0bf38839281f0cfe44fee6fb7a",
   "files": [
     {
       "path": ".nojekyll",
@@ -446,6 +446,21 @@
       "path": "assets/images/animal-park/screen-8.webp",
       "bytes": 21884,
       "sha256": "ee239f215e11ddae3a222fac5de91450b481e5df1ba29dbc34ab3a5c5e87cce6"
+    },
+    {
+      "path": "assets/images/automation-should-follow-product-risk-editorial-v5-768.webp",
+      "bytes": 31528,
+      "sha256": "e3c5f647f486704c6263d454f37e539834fb52ca6ec38e16ebb29105b7f5d618"
+    },
+    {
+      "path": "assets/images/automation-should-follow-product-risk-editorial-v5.webp",
+      "bytes": 86874,
+      "sha256": "c7f7d83e7f582583391089280432331753d40cad9a5f9127c9f3cbf2ff726af3"
+    },
+    {
+      "path": "assets/images/automation-should-follow-product-risk-og-v6.jpg",
+      "bytes": 73111,
+      "sha256": "762a6eee520ef47e8e14985374563a48d3ea188a477cdb3347ddab2cfabbab4a"
     },
     {
       "path": "assets/images/before-you-remove-code-review-name-the-risk-editorial-v5-768.webp",
@@ -899,8 +914,8 @@
     },
     {
       "path": "posts/automation-should-follow-product-risk.html",
-      "bytes": 11959,
-      "sha256": "b62f85b10dc446595347977e0e626e09c54fd4fe222e02e1cc4c1696af5a13b7"
+      "bytes": 12634,
+      "sha256": "d6aae24648bffc158ef62f6c8d9885e9c99291864027ae5520e556f76d3b9756"
     },
     {
       "path": "posts/before-you-remove-code-review-name-the-risk.html",
@@ -994,8 +1009,8 @@
     },
     {
       "path": "writing.html",
-      "bytes": 13812,
-      "sha256": "d111a6878aa94d06647cd29a2065957f4d3d94e814f7f824441b55f15d334234"
+      "bytes": 13952,
+      "sha256": "db444ce97bfdd4db58c641039094368d1fdff900b6ee1240d0c6164a5abafa98"
     }
   ]
 }
