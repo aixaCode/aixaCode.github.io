@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "0edf72f6b9dc64a5bee50eff59459a30a90daf0bf38839281f0cfe44fee6fb7a",
+  "artifact_sha256": "28cdf737d5ca2481f4e223a77869dbff856b2ab7447a0d7dc96b22a4baf29498",
   "files": [
     {
       "path": ".nojekyll",
@@ -14,8 +14,8 @@
     },
     {
       "path": "about.html",
-      "bytes": 7950,
-      "sha256": "24f15960d2b553d733be1e8e0c984499b860cf179baa2dee72974ef582d01782"
+      "bytes": 7953,
+      "sha256": "47e5d6807930b76d803e3982c1a0d748d34d2bcefaad6901e495da7e5deccf7b"
     },
     {
       "path": "apple-touch-icon.png",
@@ -408,9 +408,9 @@
       "sha256": "8268cf96f833c66a212f714d72141d77eaff4f9b30532b356300b655c2cfbf54"
     },
     {
-      "path": "assets/images/agnieszka-besz.webp",
-      "bytes": 14172,
-      "sha256": "fa42867122c4648711ef942f5b5e04612afa816cbdbc080a47f614af8345b6fb"
+      "path": "assets/images/agnieszka-besz-v2.webp",
+      "bytes": 9636,
+      "sha256": "969e4777198f50c169d4471facc72e883e0c92bc8dc63638e2249d725914e5a0"
     },
     {
       "path": "assets/images/ai-makes-building-easy-production-is-hard-editorial-v5-768.webp",
@@ -899,8 +899,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 10537,
-      "sha256": "7fa2dab63bebae3c6ea5957edbf75fc7c9ebeecb32d51f90d08c40efb1fa671b"
+      "bytes": 10540,
+      "sha256": "39bf0c54eb2959efe274dbfd71e71adc7270ea91b50400a992a9a7ecefc45479"
     },
     {
       "path": "leadership.html",
@@ -1005,7 +1005,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 2319,
-      "sha256": "22f8e29bfd0917bc046a9d5b38599a829220a3285c9b74fdfb08adb967cd2512"
+      "sha256": "835238ce06725ad1878eb4929ea4ab8f98f26db8abbe90792276602b5cb68da3"
     },
     {
       "path": "writing.html",
