@@ -83,3 +83,13 @@ cards.
 > cards between columns. At the end of the board sits a single card with a
 > small flag that only the human hand is touching. A coffee cup and a plant at
 > the edges.
+
+## 9. Automation Should Follow the Product Risk
+`automation-should-follow-product-risk`
+
+> Subject: a simple user-journey path drawn across the notebook pages, from a
+> door icon to a small heart icon, with a few stepping stones along it. Two
+> hands place small sturdy lanterns beside the hardest, riskiest stones (a
+> wobbly bridge, a gap between two pages) rather than the easy flat ones. A
+> neat pile of unused lanterns sits beside the easy part. Coffee cup and plant
+> at the edges.
