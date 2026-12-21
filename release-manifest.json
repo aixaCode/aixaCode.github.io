@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "0aca8f93e6cc1258abe45991331b172d939ad82f61e7fafc47e57ff685f11739",
+  "artifact_sha256": "9388ba2c04ad65d035ca61308465e5c886c71d14bf9da863893b5f7568ee3173",
   "files": [
     {
       "path": ".nojekyll",
@@ -859,13 +859,13 @@
     },
     {
       "path": "cv.html",
-      "bytes": 14470,
-      "sha256": "87babc005e5ac3a51c43e3a6507b2723a4788e453ba678c4dbc8e8f145c39b48"
+      "bytes": 14854,
+      "sha256": "9511064d5e4cabb6053c05c60332c20592e00e53db11100d357b25044d336d9a"
     },
     {
       "path": "cv.pdf",
-      "bytes": 9165,
-      "sha256": "b3fe9b022e1562797203a655290fbb3739660bb3429932de16f484ea85e13ea6"
+      "bytes": 9257,
+      "sha256": "50576e9d949f0ae3ae46083d3304fdab75a18b88b4823cc49efb3fc4a88df6a3"
     },
     {
       "path": "favicon-32.png",
@@ -1005,7 +1005,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 2319,
-      "sha256": "dc936130350b1e56a2867a7f7fcb065ac43f59392a32234190445d6d1b493ced"
+      "sha256": "b6b1656162bf6d2aa2e48c91019211ec16217627358859502d15a3e8f5cfa898"
     },
     {
       "path": "writing.html",

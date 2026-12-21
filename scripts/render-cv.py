@@ -50,8 +50,9 @@ def story(node):
             title=child.find(lambda n:n.has('role-title') or n.has('project-title'))
             detail=child.find(lambda n:n.has('role-dates') or n.has('meta'))
             listing=child.find(lambda n:n.tag=='ul')
-            items=[n for n in listing.children if isinstance(n,Node) and n.tag=='li']
-            intro='<b>'+escape(title.text())+'</b><br/><font size="7.9" color="#765d51">'+escape(detail.text())+'</font><br/>• '+escape(items[0].text().replace('—','-').replace('–','-'))
+            items=[n for n in listing.children if isinstance(n,Node) and n.tag=='li'] if listing else []
+            intro='<b>'+escape(title.text())+'</b><br/><font size="7.9" color="#765d51">'+escape(detail.text())+'</font>'
+            if items:intro+='<br/>• '+escape(items[0].text().replace('—','-').replace('–','-'))
             result.append(Paragraph(intro,body))
             for item in items[1:]:result.append(Paragraph('• '+escape(item.text().replace('—','-').replace('–','-')),bullet))
             result.append(Spacer(1,4))
@@ -75,7 +76,7 @@ if __name__=='__main__':
         c.setFillColor(ink)
         if page==1:
             c.setFont('Times-Roman',29);c.drawString(30,height-43,'Agnieszka Besz')
-            c.setFont('Helvetica',10);c.drawString(31,height-64,'VP of Engineering')
+            c.setFont('Helvetica',10);c.drawString(31,height-64,'Software Engineering Manager, previously VP of Engineering')
             c.setFont('Helvetica',8)
             contacts=main.find(lambda n:n.has('contact'));y=height-81
             c.drawString(31,y,'London, United Kingdom  |  aga@besz.me  |  https://besz.me/')
@@ -83,7 +84,7 @@ if __name__=='__main__':
             c.linkURL('https://besz.me/',(245,y-2,335,y+9),relative=0)
             top=height-111
         else:
-            c.setFont('Helvetica-Bold',10);c.drawString(30,height-34,'Agnieszka Besz / VP of Engineering')
+            c.setFont('Helvetica-Bold',10);c.drawString(30,height-34,'Agnieszka Besz / Software Engineering Manager')
             top=height-50
         c.setStrokeColor(HexColor('#decfc1'));c.line(397,40,397,top)
         Frame(30,39,354,top-39,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0).addFromList(left,c)
