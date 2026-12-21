@@ -93,3 +93,12 @@ cards.
 > wobbly bridge, a gap between two pages) rather than the easy flat ones. A
 > neat pile of unused lanterns sits beside the easy part. Coffee cup and plant
 > at the edges.
+
+## 10. What Becoming a Mother Made Me Notice About Leadership
+`what-becoming-a-mother-made-me-notice-about-leadership`
+
+> Subject: an open notebook with a low tray on it holding a few simple wooden
+> blocks. A small child's hand is placing a block on a half-built bridge. An
+> adult's hand rests open nearby, close enough to help but not touching. On the
+> facing page, a pencil sketch of the same bridge is being finished by another
+> adult's hand. Coffee cup and small plant at the edges.

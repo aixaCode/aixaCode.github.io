@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "9388ba2c04ad65d035ca61308465e5c886c71d14bf9da863893b5f7568ee3173",
+  "artifact_sha256": "c070a31d3ac977fdf83ddf998542ee73cfe6682c47620ebcc9aa77287bbb0653",
   "files": [
     {
       "path": ".nojekyll",
@@ -61,6 +61,16 @@
       "path": "assets/article-diagrams/changing-constraint-v6.svg",
       "bytes": 51976,
       "sha256": "35df9960f5e9eb2e853ef5923c03d8117e87d832dd4cb1ea1986a04a66976978"
+    },
+    {
+      "path": "assets/article-diagrams/decision-dependency-mobile-v6.svg",
+      "bytes": 52604,
+      "sha256": "7af395f05848901d98d1ad34fd3e2cbb8fd1344dd0a7b7222532f72b5eaabff4"
+    },
+    {
+      "path": "assets/article-diagrams/decision-dependency-v6.svg",
+      "bytes": 54730,
+      "sha256": "c4dc033c3646ba3a7aa96506de101ee3aafa38582d2e3c9476058a23fa710500"
     },
     {
       "path": "assets/article-diagrams/delivery-effort-mobile-v2.svg",
@@ -191,6 +201,16 @@
       "path": "assets/article-diagrams/kpi-question-v6.svg",
       "bytes": 53914,
       "sha256": "9a00d7dfa48a14a4a3153c2aa1b28acbc260c426c903c98285fff9a680470c4c"
+    },
+    {
+      "path": "assets/article-diagrams/mistake-diagnosis-mobile-v6.svg",
+      "bytes": 54111,
+      "sha256": "08e9a2064f971bfe00c17f2b284efd2f4c07ccf2cbb29e1e13e4bd9dd09a3d72"
+    },
+    {
+      "path": "assets/article-diagrams/mistake-diagnosis-v6.svg",
+      "bytes": 57243,
+      "sha256": "aee3a55e9f55f233509c4eaa9678d02514483ad60698379edfdc2b1ac0f64f80"
     },
     {
       "path": "assets/article-diagrams/pip-diagnosis-mobile-v2.svg",
@@ -331,6 +351,16 @@
       "path": "assets/article-diagrams/risk-based-assurance-v6.svg",
       "bytes": 57739,
       "sha256": "0043e30aa2474a202f0c8eecefdfb54cd497a83d05c344ece68f89cd4177b070"
+    },
+    {
+      "path": "assets/article-diagrams/step-in-or-observe-mobile-v6.svg",
+      "bytes": 53837,
+      "sha256": "326deeb295c037cba8ad9ea49e4fda396ef2b31549eacd62087afe7137a0568b"
+    },
+    {
+      "path": "assets/article-diagrams/step-in-or-observe-v6.svg",
+      "bytes": 54540,
+      "sha256": "5e942d861e1f13ab3de9a93606b5f7421d05201b548eb2e58017e2d2f9cfc059"
     },
     {
       "path": "assets/article-diagrams/winnable-improvement-plan-mobile-v2.svg",
@@ -884,8 +914,8 @@
     },
     {
       "path": "feed.xml",
-      "bytes": 4343,
-      "sha256": "3368dadbc1b917bde871b31cda6ff5d6c042dcffe00c8b6e4568d4c24002907c"
+      "bytes": 4835,
+      "sha256": "bcf500e89cc2d09d5a59dcf2b22d7dc245c3292caa7fa7264208027da7d6535b"
     },
     {
       "path": "icon-192.png",
@@ -953,6 +983,11 @@
       "sha256": "e85e2b539daaf3fb48e7a1870b371380a689ed6947e9dce7235afeca99655acb"
     },
     {
+      "path": "posts/what-becoming-a-mother-made-me-notice-about-leadership.html",
+      "bytes": 15693,
+      "sha256": "27b4840f7a19283b520a5b283e38157d99ca5d3271f55ebb2c50de0f6b6a6b1d"
+    },
+    {
       "path": "projects/accounting-agent.html",
       "bytes": 14365,
       "sha256": "2d7e9bf56670244a55c2695477db4837af666158ce213b91bc730d221b4a90f7"
@@ -1004,8 +1039,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 2319,
-      "sha256": "b6b1656162bf6d2aa2e48c91019211ec16217627358859502d15a3e8f5cfa898"
+      "bytes": 2451,
+      "sha256": "453a6d88bef44538c06163a53c39d8ea29166b559eb8e533a6a5552bdec460e0"
     },
     {
       "path": "writing.html",
