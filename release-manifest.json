@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "28cdf737d5ca2481f4e223a77869dbff856b2ab7447a0d7dc96b22a4baf29498",
+  "artifact_sha256": "0aca8f93e6cc1258abe45991331b172d939ad82f61e7fafc47e57ff685f11739",
   "files": [
     {
       "path": ".nojekyll",
@@ -14,8 +14,8 @@
     },
     {
       "path": "about.html",
-      "bytes": 7953,
-      "sha256": "47e5d6807930b76d803e3982c1a0d748d34d2bcefaad6901e495da7e5deccf7b"
+      "bytes": 8039,
+      "sha256": "d0636de23377b6e2a62d13c9fda5876995ad677f3dbe1c163545e3262d53359d"
     },
     {
       "path": "apple-touch-icon.png",
@@ -1005,7 +1005,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 2319,
-      "sha256": "835238ce06725ad1878eb4929ea4ab8f98f26db8abbe90792276602b5cb68da3"
+      "sha256": "dc936130350b1e56a2867a7f7fcb065ac43f59392a32234190445d6d1b493ced"
     },
     {
       "path": "writing.html",
