@@ -75,7 +75,7 @@
   }
   const duck = document.querySelector('.peek');
   if (duck) duck.addEventListener('click', () => {
-    duck.classList.add('down');
+    duck.classList.add('down', 'met');
     setTimeout(() => {
       duck.style.setProperty('--at', `${12 + Math.random() * 45}%`);
       duck.classList.remove('down');
