@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "fe75ae2acf9e859c2507f653bf6cb6a0941ce3be01fbc0d2a76793d1e670a117",
+  "artifact_sha256": "4013c7c7c69a7465a993fb6c25553a4c8f7fcf86dfca2727ab536aefb1848167",
   "files": [
     {
       "path": ".nojekyll",
@@ -9,13 +9,13 @@
     },
     {
       "path": "404.html",
-      "bytes": 6224,
-      "sha256": "8d0fdfd855145429af9623cd5d82ad2ea8f5470da8ab67d30626f3671b862779"
+      "bytes": 6263,
+      "sha256": "d206b0d33ccdd97e5aab5482690e619f956f1f829472e160279795ab915cf7c5"
     },
     {
       "path": "about.html",
-      "bytes": 8039,
-      "sha256": "d0636de23377b6e2a62d13c9fda5876995ad677f3dbe1c163545e3262d53359d"
+      "bytes": 7955,
+      "sha256": "ef210e66cd4d383dc2a64482b829977a6af3227e408dce9efe5a797da1e71497"
     },
     {
       "path": "apple-touch-icon.png",
@@ -869,13 +869,13 @@
     },
     {
       "path": "assets/site.css",
-      "bytes": 71907,
-      "sha256": "196a0af94fd438b4f7487c6ccbe6a31eb5777cd2248045b6a29c637aa17ba835"
+      "bytes": 71783,
+      "sha256": "e04142e26f36927bd9c5066a3ddebcd27d79eae6a00ef693adab8f745056591f"
     },
     {
       "path": "assets/site.js",
-      "bytes": 4049,
-      "sha256": "bae2ecbea85dcbf79c3dcbe439b88191d250e501bb2f3ac7880a346793338077"
+      "bytes": 4328,
+      "sha256": "3d2057cef731ddc42e407f1ef323c3a815e361313cfc090bb3b16132d14431f4"
     },
     {
       "path": "assets/underline-hero.svg",
@@ -889,13 +889,13 @@
     },
     {
       "path": "cv.html",
-      "bytes": 14854,
-      "sha256": "9511064d5e4cabb6053c05c60332c20592e00e53db11100d357b25044d336d9a"
+      "bytes": 12541,
+      "sha256": "68754cfdc05a56e520326974a8af6cf046f83d5bb6bca5398f64c86d758260b8"
     },
     {
       "path": "cv.pdf",
-      "bytes": 9257,
-      "sha256": "50576e9d949f0ae3ae46083d3304fdab75a18b88b4823cc49efb3fc4a88df6a3"
+      "bytes": 161267,
+      "sha256": "bdb36bae46eb4d52788552e37164e03e5d1da41b9d4d5382ba5d3893327413b9"
     },
     {
       "path": "favicon-32.png",
@@ -929,103 +929,103 @@
     },
     {
       "path": "index.html",
-      "bytes": 10540,
-      "sha256": "39bf0c54eb2959efe274dbfd71e71adc7270ea91b50400a992a9a7ecefc45479"
+      "bytes": 10926,
+      "sha256": "aa2fd626eb99a4837d601c78113dbb8b2b8fc63198618aa8e77483d256792f3f"
     },
     {
       "path": "leadership.html",
-      "bytes": 12009,
-      "sha256": "dcce488ad454c40541c094080b8c3b8af5ec9e78726a54c1c6749fc094699a24"
+      "bytes": 12048,
+      "sha256": "468f2eb3c873f637b252406feee09983e16348e01ff26de590bced0f5da1c307"
     },
     {
       "path": "posts/ai-makes-building-easy-production-is-hard.html",
-      "bytes": 16934,
-      "sha256": "1050ecac960fe7d4ff2f45d92eb0498419e5a693ce2fe82cc153d258561dd1c2"
+      "bytes": 17045,
+      "sha256": "225ce6aa86685dbf0c28184078947f5505e9aff46d24a355c302216eb2b23789"
     },
     {
       "path": "posts/automation-should-follow-product-risk.html",
-      "bytes": 12634,
-      "sha256": "d6aae24648bffc158ef62f6c8d9885e9c99291864027ae5520e556f76d3b9756"
+      "bytes": 12741,
+      "sha256": "fd9fc586f0b8514f9097783e3b09f21e46befccfffe6daf6290f01f1c98f1f9b"
     },
     {
       "path": "posts/before-you-remove-code-review-name-the-risk.html",
-      "bytes": 19834,
-      "sha256": "ca2bbd369e02ebcec86bee32acb7322675ff2a5947df7a981a92e7d2f05cc6d7"
+      "bytes": 19947,
+      "sha256": "1997a1c1f69e8540c8fcf90a1f4212bd8a42aa6e08dc3b66aff3ef33ebb50df4"
     },
     {
       "path": "posts/career-ladder-should-reduce-surprises.html",
-      "bytes": 17536,
-      "sha256": "372c49e48b297325bc6f0f5a72da00530150fff3da03547cc60eb6ca6dc9d956"
+      "bytes": 17643,
+      "sha256": "051ec4ba0b28d2363f165527fecdb3e266b65094037a3b278c67c82eb39a62fa"
     },
     {
       "path": "posts/feedback-is-the-performance-system.html",
-      "bytes": 17531,
-      "sha256": "673dfabd07b5e59f2bb7458e97c64baaca3d4242738bd0e5d2aca408e2cef242"
+      "bytes": 17635,
+      "sha256": "1b08954997e3f761aa89483de489d339c6409f33fa9decece2e0270c46bcf582"
     },
     {
       "path": "posts/make-improvement-plans-winnable.html",
-      "bytes": 20422,
-      "sha256": "14558f68a13407e0c23174fe0121366bef8063bf7ce001ccf4103f1167b704ad"
+      "bytes": 20523,
+      "sha256": "c71497ca775a69971e93e07b8771f1a1917908bec6bc853e877182906ec34907"
     },
     {
       "path": "posts/prioritization-is-constraint-management.html",
-      "bytes": 12001,
-      "sha256": "dd59cf0c9721161025d821fdca6faabc2e0c1e9998e13ef19c7be03bc2401081"
+      "bytes": 12110,
+      "sha256": "a04d892c8852532cdfbb2e494a959191ddb3c043ad4e8c8313b928a06306f3e4"
     },
     {
       "path": "posts/technical-direction-is-not-a-technology-decision.html",
-      "bytes": 7822,
-      "sha256": "6ca4ce842b60edffc10a016f732d3c7f29c5012eb05271deebb0f5f8548e794a"
+      "bytes": 7940,
+      "sha256": "4c5b2a3ab56b44f65125a6e0836177ed240ef9eba847c04c3e7682a78ca5779d"
     },
     {
       "path": "posts/use-ai-to-find-evidence-not-score-engineers.html",
-      "bytes": 23009,
-      "sha256": "e85e2b539daaf3fb48e7a1870b371380a689ed6947e9dce7235afeca99655acb"
+      "bytes": 23122,
+      "sha256": "e6f86827a54b8754f258b7510efaa6990734038b8288eb2ce0d20f52575e575d"
     },
     {
       "path": "posts/what-becoming-a-mother-made-me-notice-about-leadership.html",
-      "bytes": 15693,
-      "sha256": "b0c1b938129a62fc86390223601124bb66763e80b9d2fa0e10e31d31c4af0acf"
+      "bytes": 15733,
+      "sha256": "6d91d67ef087f115c10d49f30704f526bf200f3ed877f2598899778cd2cd7f6c"
     },
     {
       "path": "projects/accounting-agent.html",
-      "bytes": 14365,
-      "sha256": "2d7e9bf56670244a55c2695477db4837af666158ce213b91bc730d221b4a90f7"
+      "bytes": 14407,
+      "sha256": "d850723c84134edbbacaeef4a600a6c59f9cbbac98d7271aca646490fb55a0e7"
     },
     {
       "path": "projects/ai-personal-assistant.html",
-      "bytes": 20378,
-      "sha256": "47ff94ac2f3d11da1cd7bb7cf156d64d6349d674bee5e0ddd383337f873782fc"
+      "bytes": 20420,
+      "sha256": "0f2c71f9861883c4d22d13be0e21fd3d949bbf4d6982a46717b1bef832905289"
     },
     {
       "path": "projects/animal-park-management.html",
-      "bytes": 15575,
-      "sha256": "10f65c29edae83c2c193e6e37c365bcb9bed81f29e34ec438e3b4083f98fc835"
+      "bytes": 15617,
+      "sha256": "b9cbafed0200f61b1c68686282b6abae0da863b1a13e17297ca1bb7ba789fe31"
     },
     {
       "path": "projects/engineering-platform.html",
-      "bytes": 11528,
-      "sha256": "e75cdd5bfc2601b101a545a7eaa4d713dba6502144e684989547ed079c1d8f08"
+      "bytes": 11570,
+      "sha256": "a3a0f10f6b7896dd3411f47f4abba960411d964b0d429de72c6d18ab12959473"
     },
     {
       "path": "projects/index.html",
-      "bytes": 6556,
-      "sha256": "f6828c0371f65b8fbca89c02a8aef2bb1112f983c62c23f2e4f4d0641975af40"
+      "bytes": 6598,
+      "sha256": "683c231fa6bb32ef34591dffbc5f84578d683a20d6ad2f14501789108c9fbb43"
     },
     {
       "path": "projects/launcher.html",
-      "bytes": 9342,
-      "sha256": "96e3115d8457d6913b16356fb75c1610772476bb3f473e70885701c93055dd7e"
+      "bytes": 9384,
+      "sha256": "c0aa785f020bdd6043a2ed1fbfd56e516a2c6a987a1b3466f7b5a1578a636bfd"
     },
     {
       "path": "projects/scaling-engineering-org.html",
-      "bytes": 11102,
-      "sha256": "172512bab02c45c925584d2d381f30a1cb8d6ac364b4ea5745c8c38f2594574b"
+      "bytes": 11146,
+      "sha256": "c6b16199d902dadbb1b8b5489368d8ec3bb2a1c44b383192a8643c5b5ad852d2"
     },
     {
       "path": "projects/unity-explorer.html",
-      "bytes": 12332,
-      "sha256": "ca66f0ccbf334658eedb1f1388c46988abbf760f20b1af23c4ca20a3083235e0"
+      "bytes": 12374,
+      "sha256": "aa7ee077f36f5ab79e187c156ae883c6a85b4f2beb8fc27e93e91bf4bc6f84e1"
     },
     {
       "path": "robots.txt",
@@ -1040,12 +1040,12 @@
     {
       "path": "sitemap.xml",
       "bytes": 2451,
-      "sha256": "f73b11d7bb42dc24c831899ec675fbb2236d7b5aa76e8ffd4c2e0b5419ab3b7b"
+      "sha256": "f976135e56a4806b522a372777d3581848603c7cb1215d8ff5f1872fdd98897e"
     },
     {
       "path": "writing.html",
-      "bytes": 13952,
-      "sha256": "db444ce97bfdd4db58c641039094368d1fdff900b6ee1240d0c6164a5abafa98"
+      "bytes": 15457,
+      "sha256": "8d1406622195633193142b381f19c01d441510c4e99840126ab7e66c0f189cc5"
     }
   ]
 }

@@ -73,4 +73,12 @@
     }, { threshold: 0.6 });
     watch.observe(race);
   }
+  const duck = document.querySelector('.peek');
+  if (duck) duck.addEventListener('click', () => {
+    duck.classList.add('down');
+    setTimeout(() => {
+      duck.style.setProperty('--at', `${12 + Math.random() * 45}%`);
+      duck.classList.remove('down');
+    }, 650);
+  });
 })();

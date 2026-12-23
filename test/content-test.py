@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify metadata generation and release checks without external services."""
 import importlib.util
+import re
 import tempfile
 import unittest
 import xml.etree.ElementTree as E
@@ -41,5 +42,11 @@ class ContentTests(unittest.TestCase):
         self.assertIn('datetime="'+essay['published']+'"',output)
         self.assertIn(str(essay['minutes'])+' min read',output)
         self.assertNotIn('>Old<',output)
+
+    def test_project_filter_counts_match_the_cards(self):
+        page=(ROOT/'site/projects/index.html').read_text(encoding='utf-8')
+        cards=[tags.split() for tags in re.findall(r'data-tags="([^"]+)"',page)]
+        for name,count in re.findall(r'data-filter="(\w+)".*?<span class="n">(\d+)</span>',page):
+            with self.subTest(filter=name):self.assertEqual(int(count),sum(name=='all' or name in tags for tags in cards))
 
 if __name__=='__main__':unittest.main()

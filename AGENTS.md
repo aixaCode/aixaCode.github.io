@@ -24,7 +24,7 @@ The permanent besz.me publishing branch is develop; pushing reviewed rebuilt out
 - design/diagrams.json and scripts/render-diagrams.py: shared editable diagram source.
 - design/IMAGE_PROVENANCE.md: artwork provenance and generation prompt.
 - scripts/content-metadata.py: generated reading times, RSS, sitemap and cache hashes.
-- scripts/render-cv.py: PDF from the public HTML CV, optional pinned ReportLab authoring tool.
+- scripts/render-cv.py: PDF printed from the public HTML CV with an installed Chrome or Edge.
 - test/content-test.py: metadata/reference regression checks.
 
 Update the source hash in content/cv-pdf-source.sha256 only after regenerating and
