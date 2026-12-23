@@ -28,6 +28,10 @@ class ContentTests(unittest.TestCase):
         self.assertIn('https://besz.me/',urls)
         self.assertFalse(any('404.html' in url for url in urls))
 
+    def test_pages_have_no_inline_styles_the_live_policy_would_block(self):
+        for page in (ROOT/'site').rglob('*.html'):
+            with self.subTest(page=page.name):self.assertNotRegex(page.read_text(encoding='utf-8'),r'<[^>]+ style="')
+
     def test_broken_generated_output_references_are_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp).resolve();page=root/'index.html'

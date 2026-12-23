@@ -361,3 +361,14 @@ html,body{background:#fff}
 }
 .social-links{gap:6px}.social-links a{padding:0 8px;min-width:44px}.article-toc summary{padding:12px 0}.chip .n{opacity:.85}
 .about-section .experience-note h3{margin:0}
+/* Essay covers keep one name on every page, so the picture grows into its essay.
+   Named here because the live security policy blocks inline styles. */
+img[src*="ai-makes-building-easy-production-is-hard-editorial"]{view-transition-name:ai-makes-building-easy-production-is-hard}
+img[src*="automation-should-follow-product-risk-editorial"]{view-transition-name:automation-should-follow-product-risk}
+img[src*="before-you-remove-code-review-name-the-risk-editorial"]{view-transition-name:before-you-remove-code-review-name-the-risk}
+img[src*="career-ladder-should-reduce-surprises-editorial"]{view-transition-name:career-ladder-should-reduce-surprises}
+img[src*="feedback-is-the-performance-system-editorial"]{view-transition-name:feedback-is-the-performance-system}
+img[src*="make-improvement-plans-winnable-editorial"]{view-transition-name:make-improvement-plans-winnable}
+img[src*="prioritization-is-constraint-management-editorial"]{view-transition-name:prioritization-is-constraint-management}
+img[src*="technical-direction-is-not-a-technology-decision-editorial"]{view-transition-name:technical-direction-is-not-a-technology-decision}
+img[src*="use-ai-to-find-evidence-not-score-engineers-editorial"]{view-transition-name:use-ai-to-find-evidence-not-score-engineers}
