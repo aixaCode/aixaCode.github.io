@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Planning Page for Animal Park - Agnieszka Besz</title><meta name="description" content="A small internal tool for my mobile game: plan news and special weeks, see them as players will, check the rules, review every change and undo it."><meta name="theme-color" content="#fff8f0"><link rel="icon" href="../favicon.ico" sizes="32x32"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest"><link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="canonical" href="https://besz.me/projects/animal-park-planning.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Agnieszka Besz"><meta property="og:title" content="A Planning Page for Animal Park"><meta property="og:description" content="A small internal tool for my mobile game: plan news and special weeks, see them as players will, check the rules, review every change and undo it."><meta property="og:url" content="https://besz.me/projects/animal-park-planning.html"><meta property="og:image" content="https://besz.me/assets/images/og-default-v4.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A Planning Page for Animal Park"><meta name="twitter:description" content="A small internal tool for my mobile game: plan news and special weeks, see them as players will, check the rules, review every change and undo it."><meta name="twitter:image" content="https://besz.me/assets/images/og-default-v4.jpg"><link rel="stylesheet" href="../assets/content.css?v=a513520e61"><link rel="stylesheet" href="../assets/site.css?v=f300770929"><script src="../assets/site.js?v=52b5215894" defer></script><link rel="alternate" type="application/rss+xml" title="Agnieszka Besz — essays" href="../feed.xml"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header" id="site-header"><div class="shell header-inner"><div class="identity"><a class="wordmark" href="../index.html" aria-label="aixaCode — Agnieszka Besz, home">aixa<em>Code</em></a><span class="identity-note">AGNIESZKA BESZ<br>ENGINEERING LEADER &amp; BUILDER</span></div><button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="../writing.html">Writing</a><a href="../projects/index.html" aria-current="page">Selected work</a><a href="../about.html">About</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></nav></div></header><main class="shell content-page" id="main">
+<section class="hero">
+<p class="eyebrow mono"> Case study</p>
+<h1>A Planning Page for Animal Park</h1>
+<p class="lead">I built a small admin page where I can plan news and special weeks for Animal Park, see them as a player will and check every change before anything is sent. For now it runs only on my computer, against a test copy of the game.</p>
+<p class="stack">Node.js / plain HTML and JavaScript / the game’s own data formats</p>
+<div aria-label="Project topics" class="topic-tags"><a href="index.html?filter=games">Games</a></div>
+<div class="actions"><span class="meta">Works on a test copy. It cannot publish to the real game yet.</span><a class="btn" href="animal-park-management.html">Animal Park</a><a class="btn" href="index.html">All projects</a></div>
+</section>
+<div class="case-layout">
+<div>
+<section class="case-section" id="why">
+<h2>The problem</h2>
+<p>A live game needs small regular things: a note from the park, a gift, a special week. Each one is a few lines of data. A wrong date or one extra zero reaches every player at once.</p>
+<p>I wanted a tool that makes the usual mistakes hard to make, and that I can use on a tired evening without remembering how the data is written.</p>
+</section>
+<section class="case-section" id="write">
+<h2>Write it and see it</h2>
+<figure class="product-shot"><picture><source media="(max-width: 640px)" srcset="../assets/images/animal-park-planning/edit-mobile.webp" width="938" height="2044"/><img src="../assets/images/animal-park-planning/edit.webp" alt="A form with title, text, dates and a gift of 20 coins, next to the same news drawn as it looks in the game" width="1400" height="893" loading="lazy" decoding="async"/></picture><figcaption>The form, and the news as a player will see it. Sample text.</figcaption></figure>
+<p>The preview sits next to the form. The page checks the length of the text, the dates and the size of the gift. Many of our players are children, so it also stops words that push them to hurry or buy.</p>
+</section>
+<section class="case-section" id="calendar">
+<h2>See the whole month</h2>
+<figure class="product-shot"><picture><source media="(max-width: 640px)" srcset="../assets/images/animal-park-planning/calendar-mobile.webp" width="1000" height="859"/><img src="../assets/images/animal-park-planning/calendar.webp" alt="A calendar with weeks from Tuesday to Monday, showing the regular event and sample news drafts" width="1400" height="698" loading="lazy" decoding="async"/></picture><figcaption>News and events on one calendar. The drafts are samples.</figcaption></figure>
+<p>The calendar shows news and events together, so a gap or two things on the same day is easy to spot. I can also pick any day and see what a player would have on the screen.</p>
+</section>
+<section class="case-section" id="publish">
+<h2>Publishing is the careful part</h2>
+<figure class="article-figure sketch-flow-figure project-flow-figure">
+<h3 class="diagram-title">Nothing reaches players from a single click.</h3>
+<picture>
+<source media="(max-width: 640px)" srcset="../assets/project-diagrams/plan-check-publish-mobile-v6.svg" width="650" height="1263"/>
+<img alt="A draft is checked against the rules, previewed as a player sees it and shown with every change in one list. Only then does the owner confirm, and the old version is kept." decoding="async" loading="lazy" src="../assets/project-diagrams/plan-check-publish-v6.svg" width="1170" height="538"/>
+</picture>
+<figcaption>The version before is always kept, so a change can be taken back.</figcaption>
+</figure>
+<figure class="product-shot"><picture><source media="(max-width: 640px)" srcset="../assets/images/animal-park-planning/review-mobile.webp" width="1000" height="904"/><img src="../assets/images/animal-park-planning/review.webp" alt="A page titled Publish these 3 changes, listing the title, text, dates and gift of each sample" width="1400" height="893" loading="lazy" decoding="async"/></picture><figcaption>Everything that would change, in words, before the final button.</figcaption></figure>
+<ul class="list-clean"><li><strong>It only knows the test copy.</strong> The page refuses to start against the real game, so a mistake here reaches nobody.</li><li><strong>The real game needs a person.</strong> Publishing there is designed to need my own confirmation for exactly the change on the screen. An AI session can prepare a draft, but it must not be able to send it.</li><li><strong>Undo is part of the first version.</strong> The old version is kept and every attempt is written in a log.</li></ul>
+</section>
+<section class="case-section" id="now">
+<h2>Where it is now</h2>
+<p>I can plan, preview, publish and undo on the test copy. Signing in and publishing to the real game come later, after a separate review of who may do what.</p>
+</section>
+<section class="case-section" id="lessons">
+<h2>What I learned</h2>
+<ul><li>An internal tool deserves a preview as much as a customer product does. Many mistakes are obvious once you see the result.</li><li>Rules such as “no pressure on children” are easy to forget in a document. In the tool they are checked every time.</li></ul>
+</section>
+</div>
+<aside class="toc">
+<a href="#why">The problem</a>
+<a href="#write">Write it and see it</a>
+<a href="#calendar">See the whole month</a>
+<a href="#publish">Publishing is the careful part</a>
+<a href="#now">Where it is now</a>
+<a href="#lessons">What I learned</a>
+</aside>
+</div>
+
+</main><footer class="site-footer shell" id="contact"><div class="footer-top"><div><div class="label">Say hello</div><h2>Got something to build, or a question about an essay? Write to me.</h2></div><a class="footer-email" href="mailto:aga@besz.me">aga@besz.me</a></div><div class="footer-bottom"><span>© 2026 Agnieszka Besz · aixaCode</span><div class="social-links"><a href="https://www.linkedin.com/in/agabesz">LinkedIn</a><a href="https://github.com/aixaCode">GitHub</a><a href="https://gbfactory.uk/">GB Factory</a><a href="../cv.html">CV</a></div></div></footer></body></html>

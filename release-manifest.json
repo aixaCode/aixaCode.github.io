@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "81e928a7096d24d7c8f43650936be4b6cd125809ab63181a8c8dd7decab7277d",
+  "artifact_sha256": "4bae5d25b0a08d34ff0f7a016b56efba2a745f9981fae3cd9ffea399cfd0647e",
   "files": [
     {
       "path": ".nojekyll",
@@ -10,12 +10,12 @@
     {
       "path": "404.html",
       "bytes": 6263,
-      "sha256": "43a90e4fe7fa9fd564b3b7b581a93c3c9f2a4f5e93237a6303d25f00fcc22885"
+      "sha256": "11a5629a99a658c7bbbf19463e7890decaaed8b5a4ed45069ea3585c9dfdb2fc"
     },
     {
       "path": "about.html",
       "bytes": 7955,
-      "sha256": "504bd59f94f53455e8301f4ea3b308e69eabee22545921f4d99c6450844e07be"
+      "sha256": "a4d20b11b6343d89df2687fd70f4483e089f8b74cd2f89f0ddd34a850c42a4dc"
     },
     {
       "path": "apple-touch-icon.png",
@@ -478,6 +478,61 @@
       "sha256": "ee239f215e11ddae3a222fac5de91450b481e5df1ba29dbc34ab3a5c5e87cce6"
     },
     {
+      "path": "assets/images/animal-park-defold/anvil.webp",
+      "bytes": 61458,
+      "sha256": "f51c7b5ea5a942a206e511307c684b28198afbe522101f729d8dacbc67dea1d3"
+    },
+    {
+      "path": "assets/images/animal-park-defold/blast.webp",
+      "bytes": 63166,
+      "sha256": "f9ccbdaacacc050d52ebbcd53dcbcac63462b54826a8543ebdcb1440673a072a"
+    },
+    {
+      "path": "assets/images/animal-park-defold/park.webp",
+      "bytes": 89116,
+      "sha256": "c7fde3e0730d03a11a80fde3a4bff91cb55c9dc91a5d0e93b0eae00576c14f5e"
+    },
+    {
+      "path": "assets/images/animal-park-defold/side-by-side.webp",
+      "bytes": 64416,
+      "sha256": "c3b72520e384b5471f57b2394574105dd6d23480ef3c99dab8b9262c6c1b3369"
+    },
+    {
+      "path": "assets/images/animal-park-defold/win.webp",
+      "bytes": 35144,
+      "sha256": "1877028b02d3fed1628d72b0cbd4861973539ced1ecab1d3e5ce4471f2cd623e"
+    },
+    {
+      "path": "assets/images/animal-park-planning/calendar-mobile.webp",
+      "bytes": 26710,
+      "sha256": "33fece990de1d9359d0672ad68a6b16d9594fc6d4e431c47a1e3820541effb6a"
+    },
+    {
+      "path": "assets/images/animal-park-planning/calendar.webp",
+      "bytes": 28612,
+      "sha256": "0ba9e66413c5cda48fb4ea4958fbbb46343c2684202217256282d81a0c29be35"
+    },
+    {
+      "path": "assets/images/animal-park-planning/edit-mobile.webp",
+      "bytes": 77340,
+      "sha256": "7dedbf68ab769c1e7003160421f2d2c9e027a2ef044d6a424c46926821ffb69f"
+    },
+    {
+      "path": "assets/images/animal-park-planning/edit.webp",
+      "bytes": 59084,
+      "sha256": "81b3eba6846d49810d7a74f572476b8a4bd56d62128bd461816af5a955c1c3c2"
+    },
+    {
+      "path": "assets/images/animal-park-planning/review-mobile.webp",
+      "bytes": 45276,
+      "sha256": "c31bcc39f9dbed0fed36c82a21914a9685156972999128c6df636c5b61cbf0ae"
+    },
+    {
+      "path": "assets/images/animal-park-planning/review.webp",
+      "bytes": 44792,
+      "sha256": "871e41556a4e42a352be5361f48fc485459b0419b8e72c25968a8217c6bb5bd1"
+    },
+    {
       "path": "assets/images/automation-should-follow-product-risk-editorial-v5-768.webp",
       "bytes": 31528,
       "sha256": "e3c5f647f486704c6263d454f37e539834fb52ca6ec38e16ebb29105b7f5d618"
@@ -571,6 +626,26 @@
       "path": "assets/images/feedback-is-the-performance-system-og-v6.jpg",
       "bytes": 81128,
       "sha256": "b80cbc9ccbc18dd1710a5096583671f7df8c16bb5bbc266029b27ae94e5784a3"
+    },
+    {
+      "path": "assets/images/luke/calendar.webp",
+      "bytes": 25372,
+      "sha256": "b313c08c72b944d88e5fece50fbe95ee1b7576463fa1de7a34dd6a894d3cb864"
+    },
+    {
+      "path": "assets/images/luke/chat.webp",
+      "bytes": 29142,
+      "sha256": "887a099112ccc317e58ad2352df116d9d943a3cda596843f6df547924d11fdf8"
+    },
+    {
+      "path": "assets/images/luke/home.webp",
+      "bytes": 31984,
+      "sha256": "c1b109aabd6f07a73345db9495d7e6cab849e08e79c3bd4345eda3edadd24716"
+    },
+    {
+      "path": "assets/images/luke/today.webp",
+      "bytes": 41524,
+      "sha256": "37c8b5b30088471dd6d45d625e962aa88fd91ab2b748ba954a6618eee8dfb456"
     },
     {
       "path": "assets/images/make-improvement-plans-winnable-editorial-v4-768.webp",
@@ -848,6 +923,26 @@
       "sha256": "c15883aade9c46559da7882c7319eee2a3a700871a88bd1de62e90e91d54a794"
     },
     {
+      "path": "assets/project-diagrams/one-game-code-two-homes-mobile-v6.svg",
+      "bytes": 54514,
+      "sha256": "07779d76cd9b86059b520de0f10bda3a38c1990325d5bd0efc5d970f64e23227"
+    },
+    {
+      "path": "assets/project-diagrams/one-game-code-two-homes-v6.svg",
+      "bytes": 54740,
+      "sha256": "1098978648b501849b3d7c9d0bb325efab5ba89d78e80804bd33663174509b19"
+    },
+    {
+      "path": "assets/project-diagrams/plan-check-publish-mobile-v6.svg",
+      "bytes": 54213,
+      "sha256": "3d079cd5b5d5c5fc72c456d0709acf9cfb19310922ee5b86b48dc7de79b659cc"
+    },
+    {
+      "path": "assets/project-diagrams/plan-check-publish-v6.svg",
+      "bytes": 54335,
+      "sha256": "0b2e85f4cb1a0e81e4bf94e7acc5d6ac07dc884f640209a9f5d56d2d3d81d67a"
+    },
+    {
       "path": "assets/project-diagrams/server-authoritative-game-state-mobile-v6.svg",
       "bytes": 54762,
       "sha256": "3b878e56399b3ef6cdd656f43bd05212d03cc33d8285b1a39ebed0610513899b"
@@ -868,9 +963,19 @@
       "sha256": "e91b1dc2d49ff72c1074829947626b8fe42bf69410125a0d0ca5edac61135461"
     },
     {
+      "path": "assets/project-diagrams/unity-to-defold-loop-mobile-v6.svg",
+      "bytes": 54458,
+      "sha256": "c5b1545a01fff1151a3d6eb8d0cd9e9eb41a60d9ab8cfed1176cf55309ff1ae9"
+    },
+    {
+      "path": "assets/project-diagrams/unity-to-defold-loop-v6.svg",
+      "bytes": 54453,
+      "sha256": "ea4e047e34d28164094915dcf327fb98686819a53bacda15112cc26da8f3d238"
+    },
+    {
       "path": "assets/site.css",
-      "bytes": 72768,
-      "sha256": "ce83c3166fc52cc30a7c4bc0c47a7144c57afd00bc60fe182eb1b3fb29721226"
+      "bytes": 73230,
+      "sha256": "1ec0a0fb28eb2d481a8b3d28b4a11403f6a234c2544ec712250c74592eaa4fa3"
     },
     {
       "path": "assets/site.js",
@@ -890,12 +995,12 @@
     {
       "path": "cv.html",
       "bytes": 12541,
-      "sha256": "e5dcf817c6f04ce5ab2b706052df4686212c0319a8c25423262846c014ce36cc"
+      "sha256": "c078fd92329198fbf2be901027dd18dd6b6ff59f5156e3119799693c1c804dba"
     },
     {
       "path": "cv.pdf",
       "bytes": 161267,
-      "sha256": "cfe0eff087bb5f3dc693ef92661be92711764d42eecfa124d9ac1068e014da8a"
+      "sha256": "e4069a8caa83c3bb45f542b8fb7940ec2a664190dc29eb347fda6d95743ad6ec"
     },
     {
       "path": "favicon-32.png",
@@ -929,103 +1034,118 @@
     },
     {
       "path": "index.html",
-      "bytes": 10782,
-      "sha256": "53e35c33091223439c018ff1fe07884b7aae9aeae76c054537f74863afe51151"
+      "bytes": 10780,
+      "sha256": "53bc4b6bbab5064c3745cc1024aa8b63d0e3d6b7853d917c7bb9d1070e9394d5"
     },
     {
       "path": "leadership.html",
       "bytes": 12048,
-      "sha256": "ed807868e338bbb831be7948078f2d91968915c10ed5729ebc111df2f8a3fbc7"
+      "sha256": "b8e4e29d61bd87e6c0ab63cd37cbc39c4119f990d8b26ac40aeaa1b3d4869749"
     },
     {
       "path": "posts/ai-makes-building-easy-production-is-hard.html",
       "bytes": 16974,
-      "sha256": "f03bc1f987e5f0e6e1aa1a605681ecf70ea7f85be703615a9f67be0938f30c6a"
+      "sha256": "8af037aede4a72c89143233cad687fe19fa704b249124d49cb590a941804c0ef"
     },
     {
       "path": "posts/automation-should-follow-product-risk.html",
       "bytes": 12674,
-      "sha256": "b8a67201d8f9ea246d3f44477dd77a95007c093661e35f1651ec2964fd0d7230"
+      "sha256": "fa19c18db415c80d916bd1177309bafe0460aea656486e2f23624c378746550e"
     },
     {
       "path": "posts/before-you-remove-code-review-name-the-risk.html",
       "bytes": 19874,
-      "sha256": "6f005b56f5f7844e61f85e1bb868dedc9765eb4a1a3e8b9afe1f25e961cef831"
+      "sha256": "1a03f83ff80b148af4308a187572fa15c423a01497bb84dc446ce5b2835e2835"
     },
     {
       "path": "posts/career-ladder-should-reduce-surprises.html",
       "bytes": 17577,
-      "sha256": "af7f3a07cd37dee6906d36fa5b95a88439a62d28862612ba3a12e1d9fcdcd2bd"
+      "sha256": "5dc3d37a45f84315a2386890201727daefdbd54bad2be0633ff5ef9063e9f955"
     },
     {
       "path": "posts/feedback-is-the-performance-system.html",
       "bytes": 17572,
-      "sha256": "f89a97bad31cc6fe34a6c182ba42a5406017d62559bf673a27c26594cc0c5b72"
+      "sha256": "76f020035ca27e0d46edbf95d33bfdb7f39c23a90368449f85ac5def00ca3b9e"
     },
     {
       "path": "posts/make-improvement-plans-winnable.html",
       "bytes": 20463,
-      "sha256": "84ee8b5202295fa0c67b81433961abce92578942cd6eadb826bac7ea9ae3afc3"
+      "sha256": "5ec53110ab24338edb2cf1b72f6420b022eafc0dcae4a1b40718a57d48f13116"
     },
     {
       "path": "posts/prioritization-is-constraint-management.html",
       "bytes": 12041,
-      "sha256": "2db0471f003b2d703c439d892d75144ca56c817f8b952cd6b9d7085edb1fd581"
+      "sha256": "588256a0b761ab1dc4ba74847c33a25233810dabb4300fbdc4e98183a9989768"
     },
     {
       "path": "posts/technical-direction-is-not-a-technology-decision.html",
       "bytes": 7862,
-      "sha256": "1d25eee412f45e3e7b0692c579ec298e49d0cff9974ffaef12c3ad40af9e01c5"
+      "sha256": "bd0ea058f6f0e6baa80c99879926b4fb06d1057bed6ffd2c28bb5bf5b33e5c9e"
     },
     {
       "path": "posts/use-ai-to-find-evidence-not-score-engineers.html",
       "bytes": 23050,
-      "sha256": "be6e596270fd73fcb62ada8083a96f6dc092983eb329ad8d79f241f9dea5c51b"
+      "sha256": "6f3466eb6867478e442ceb670606a329a835ac9c134761bc739eab8fa62592db"
     },
     {
       "path": "posts/what-becoming-a-mother-made-me-notice-about-leadership.html",
       "bytes": 15733,
-      "sha256": "c3f10d7f5a103c86c174153c5e44b5462b3780d373573614747981abe49d4160"
+      "sha256": "5d41b7c630c149962813f777f62820dedc947e7ee69b4f813eee9e8d605ff071"
     },
     {
       "path": "projects/accounting-agent.html",
       "bytes": 14407,
-      "sha256": "26fdc59d1e1351b508b01b5ba82ac63a832e73d88159670b65925467580445f4"
+      "sha256": "1b2d8d6fb3a0c026b383758fe950d67013fb65a65771bf30e20331be3077f813"
     },
     {
       "path": "projects/ai-personal-assistant.html",
-      "bytes": 20420,
-      "sha256": "f051b8382d38313f8053dd65c0d952ed99ff158ca913e8133d4de3a462b1ab50"
+      "bytes": 16552,
+      "sha256": "fe363c5ecc2d58182acbd0228f8abc658b581c2d2dddd128b0b6264fb4e1a5a0"
+    },
+    {
+      "path": "projects/animal-park-defold.html",
+      "bytes": 11818,
+      "sha256": "b20c32bd9e79e944ca9a1996d9a0dde9f40f1e4bee2a30e9d5ae1c7c44c7099a"
     },
     {
       "path": "projects/animal-park-management.html",
-      "bytes": 15617,
-      "sha256": "a9b3a854bb88dc171ad47c67236952be49b242d314d80fb3ecce9f663d7c634f"
+      "bytes": 16395,
+      "sha256": "3ccb47e4d02bd879e2de8ebff2bd4b6937e83ad9c1a51339300c8e0c400b16f8"
+    },
+    {
+      "path": "projects/animal-park-planning.html",
+      "bytes": 9123,
+      "sha256": "96121661440d07e0b75568ea27cb79ee2d6f75caa14d8a11d475ea472afe07db"
+    },
+    {
+      "path": "projects/animal-park-server.html",
+      "bytes": 9619,
+      "sha256": "5019f59c7a5f07e696b1355495f444b9d00e9b556b53c276a154a0e60377ef52"
     },
     {
       "path": "projects/engineering-platform.html",
       "bytes": 11570,
-      "sha256": "ccbfed0547cc0f94e459ed3cf76dcb5a96aa8d2696cd1002997eefb8a10b85d9"
+      "sha256": "624064811cd1711cd3cbd838ae2f5536e8898d331044d05b6af400c99c7a7010"
     },
     {
       "path": "projects/index.html",
-      "bytes": 6598,
-      "sha256": "ebb6caca7f423cd1920cab14f9754518a02969738b6f64983ae4431f68517a5a"
+      "bytes": 7449,
+      "sha256": "854acb0cc269b8ddd4a0d9c9634402befd2b34b87f719308b8f0292d6969e1d9"
     },
     {
       "path": "projects/launcher.html",
       "bytes": 9384,
-      "sha256": "b325294ba5aebdd0b73072b9ee8f2a3648844a2247519df70443b93b2d26ad27"
+      "sha256": "c2dcf0aaeb2df16d866b17610bbcbb7aa29e87324a0d5fc78e9c0db88e8d3893"
     },
     {
       "path": "projects/scaling-engineering-org.html",
       "bytes": 11146,
-      "sha256": "36a1dffbb7fa8596de320cec2729c2abe1be3ade1e9f51045dc44421a1a9355e"
+      "sha256": "340f7a1ece1ac7e5067698e295713bc9506929de199f311cc837c2fe9bc05232"
     },
     {
       "path": "projects/unity-explorer.html",
       "bytes": 12374,
-      "sha256": "15e1bca7d9081b2a91bf1e92ef7942c1f8c8aa848c8c3281c41dfd162b26bf5a"
+      "sha256": "cd5c889f874086f222b4a38d876b5dc09f23c812e503eabc9d0f8cff9ccea3f4"
     },
     {
       "path": "robots.txt",
@@ -1039,13 +1159,13 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 2451,
-      "sha256": "f976135e56a4806b522a372777d3581848603c7cb1215d8ff5f1872fdd98897e"
+      "bytes": 2750,
+      "sha256": "d0349428c8c2a801da18d306d50fff32640b8c2b9a8304b3401d718a58c87934"
     },
     {
       "path": "writing.html",
       "bytes": 14834,
-      "sha256": "9382f607a3dd0b41821ea0afb3e6d243f8d44438f623059b37cfa539c6eba37d"
+      "sha256": "fca337abb0d41127149986af92320fcff2a9efa24d633d42747c40c854cd232f"
     }
   ]
 }

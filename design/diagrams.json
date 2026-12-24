@@ -1720,5 +1720,184 @@
       ]
     ],
     "branch_desktop": true
+  },
+  {
+    "folder": "project-diagrams",
+    "slug": "unity-to-defold-loop",
+    "title": "Convert, then compare.",
+    "nodes": [
+      {
+        "id": "u",
+        "label": "Unity project",
+        "role": "input",
+        "detail": "Layouts, art, levels"
+      },
+      {
+        "id": "t",
+        "label": "Conversion tools",
+        "role": "step",
+        "detail": "One command"
+      },
+      {
+        "id": "d",
+        "label": "Defold game",
+        "role": "key"
+      },
+      {
+        "id": "c",
+        "label": "Side by side",
+        "role": "human",
+        "detail": "Unity and Defold"
+      },
+      {
+        "id": "ok",
+        "label": "It matches",
+        "role": "safe",
+        "detail": "Signed off"
+      },
+      {
+        "id": "no",
+        "label": "It differs",
+        "role": "risk",
+        "detail": "Fix, compare again"
+      }
+    ],
+    "edges": [
+      [
+        "u",
+        "t"
+      ],
+      [
+        "t",
+        "d"
+      ],
+      [
+        "d",
+        "c"
+      ],
+      [
+        "c",
+        "ok"
+      ],
+      [
+        "c",
+        "no"
+      ]
+    ]
+  },
+  {
+    "folder": "project-diagrams",
+    "slug": "one-game-code-two-homes",
+    "title": "One set of rules, two places to run.",
+    "nodes": [
+      {
+        "id": "g",
+        "label": "Game code",
+        "role": "key",
+        "detail": "Saves, clubs, chat, tournaments"
+      },
+      {
+        "id": "f",
+        "label": "Current cloud backend",
+        "role": "step",
+        "detail": "Live players today"
+      },
+      {
+        "id": "s",
+        "label": "Our own server",
+        "role": "open",
+        "detail": "Tested, no players yet"
+      },
+      {
+        "id": "a",
+        "label": "Cloud database",
+        "role": "step"
+      },
+      {
+        "id": "p",
+        "label": "PostgreSQL + files",
+        "role": "safe"
+      }
+    ],
+    "edges": [
+      [
+        "g",
+        "f"
+      ],
+      [
+        "g",
+        "s"
+      ],
+      [
+        "f",
+        "a"
+      ],
+      [
+        "s",
+        "p"
+      ]
+    ]
+  },
+  {
+    "folder": "project-diagrams",
+    "slug": "plan-check-publish",
+    "title": "From a draft to the players.",
+    "nodes": [
+      {
+        "id": "d",
+        "label": "Draft",
+        "role": "input"
+      },
+      {
+        "id": "r",
+        "label": "Rule checks",
+        "role": "step",
+        "detail": "Dates, gifts, wording"
+      },
+      {
+        "id": "p",
+        "label": "Preview",
+        "role": "step",
+        "detail": "As a player sees it"
+      },
+      {
+        "id": "l",
+        "label": "Every change in one list",
+        "role": "step"
+      },
+      {
+        "id": "o",
+        "label": "I confirm",
+        "role": "human"
+      },
+      {
+        "id": "s",
+        "label": "Published",
+        "role": "safe",
+        "detail": "Old version kept"
+      }
+    ],
+    "edges": [
+      [
+        "d",
+        "r"
+      ],
+      [
+        "r",
+        "p"
+      ],
+      [
+        "p",
+        "l"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "o",
+        "s"
+      ]
+    ]
   }
 ]

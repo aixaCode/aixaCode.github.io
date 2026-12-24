@@ -372,3 +372,6 @@ img[src*="make-improvement-plans-winnable-editorial"]{view-transition-name:make-
 img[src*="prioritization-is-constraint-management-editorial"]{view-transition-name:prioritization-is-constraint-management}
 img[src*="technical-direction-is-not-a-technology-decision-editorial"]{view-transition-name:technical-direction-is-not-a-technology-decision}
 img[src*="use-ai-to-find-evidence-not-score-engineers-editorial"]{view-transition-name:use-ai-to-find-evidence-not-score-engineers}
+.content-page .case-section .game-shots ul:not([class])>li{padding-left:0}.content-page .case-section .game-shots ul:not([class])>li::before{content:none}
+.case-section .game-shots:not(:last-child),.case-section .product-shot:not(:last-child){margin-bottom:30px}
+@media(max-width:720px){.content-page .decision-table.numbers tr{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 10px}.content-page .decision-table.numbers td:first-child{grid-column:1/-1}}
