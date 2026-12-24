@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "4bae5d25b0a08d34ff0f7a016b56efba2a745f9981fae3cd9ffea399cfd0647e",
+  "artifact_sha256": "059cb5022c844e0e43ec62a1f43e378d031fd31152aa9e6dc244f960f482cfcf",
   "files": [
     {
       "path": ".nojekyll",
@@ -1094,8 +1094,8 @@
     },
     {
       "path": "projects/accounting-agent.html",
-      "bytes": 14407,
-      "sha256": "1b2d8d6fb3a0c026b383758fe950d67013fb65a65771bf30e20331be3077f813"
+      "bytes": 16729,
+      "sha256": "8c44fb9abff9426117ba9d9f85c7f07433870a13269f5d6532b11a70ac34ea4e"
     },
     {
       "path": "projects/ai-personal-assistant.html",
@@ -1160,7 +1160,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 2750,
-      "sha256": "d0349428c8c2a801da18d306d50fff32640b8c2b9a8304b3401d718a58c87934"
+      "sha256": "6d45a6922c57f8be49e4bd030b961d75e9e1231a888ae300b396ff52be03f9f7"
     },
     {
       "path": "writing.html",
