@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify metadata generation and release checks without external services."""
 import importlib.util
+import json
 import re
 import tempfile
 import unittest
@@ -12,6 +13,11 @@ spec=importlib.util.spec_from_file_location('build',ROOT/'scripts/build-site.py'
 metadata=build.metadata
 
 class ContentTests(unittest.TestCase):
+    def test_release_manifest_uses_the_deployer_file_order(self):
+        manifest = json.loads((ROOT / 'release-manifest.json').read_text(encoding='utf8'))
+        paths = [record['path'] for record in manifest['files']]
+        self.assertEqual(paths, sorted(paths))
+
     def test_reading_body_excludes_navigation_and_diagram_captions(self):
         parser=metadata.BodyText()
         parser.feed('<nav>not counted</nav><div class="article-body"><p>Real body.</p><figure><img src="x"><figcaption>not counted</figcaption></figure><p>Another paragraph.</p></div><footer>not counted</footer>')

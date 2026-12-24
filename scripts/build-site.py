@@ -102,7 +102,9 @@ def build(files):
         (OUTPUT / name).write_bytes(data)
     check(sorted(p for p in OUTPUT.rglob('*') if p.is_file()), OUTPUT, generated=False)
     records = []
-    for destination in sorted(p for p in OUTPUT.rglob('*') if p.is_file()):
+    # Sort by the full published path, as the deployer does; sorting Path objects goes folder by folder.
+    for destination in sorted((p for p in OUTPUT.rglob('*') if p.is_file()),
+                              key=lambda p: p.relative_to(OUTPUT).as_posix()):
         relative = destination.relative_to(OUTPUT)
         data = destination.read_bytes()
         records.append({'path': relative.as_posix(), 'bytes': len(data),

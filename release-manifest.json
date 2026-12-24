@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "059cb5022c844e0e43ec62a1f43e378d031fd31152aa9e6dc244f960f482cfcf",
+  "artifact_sha256": "322f978672a210037b08e8e1704c34cf185f3963edc97cc6c920795bf6d2c5e2",
   "files": [
     {
       "path": ".nojekyll",
@@ -458,26 +458,6 @@
       "sha256": "c226dd36703d1c2c5c2cc22185390392f38df4d189fade1ac69a4947a66cee8c"
     },
     {
-      "path": "assets/images/animal-park/screen-1.webp",
-      "bytes": 35384,
-      "sha256": "594ec2a70ba9a0b689c67a15f2eff6c4d2d4d5984994b257219dfa6ebeeb5259"
-    },
-    {
-      "path": "assets/images/animal-park/screen-5.webp",
-      "bytes": 28044,
-      "sha256": "90657d8c3492db9cd2e16b8ce95a532bfedb5461e0746a7e71dcbd8d340ab55b"
-    },
-    {
-      "path": "assets/images/animal-park/screen-6.webp",
-      "bytes": 20482,
-      "sha256": "43ec0643d46147c9e0a4a63554346a41f1e1b85ae86d5fff99e03682fe17ed96"
-    },
-    {
-      "path": "assets/images/animal-park/screen-8.webp",
-      "bytes": 21884,
-      "sha256": "ee239f215e11ddae3a222fac5de91450b481e5df1ba29dbc34ab3a5c5e87cce6"
-    },
-    {
       "path": "assets/images/animal-park-defold/anvil.webp",
       "bytes": 61458,
       "sha256": "f51c7b5ea5a942a206e511307c684b28198afbe522101f729d8dacbc67dea1d3"
@@ -531,6 +511,26 @@
       "path": "assets/images/animal-park-planning/review.webp",
       "bytes": 44792,
       "sha256": "871e41556a4e42a352be5361f48fc485459b0419b8e72c25968a8217c6bb5bd1"
+    },
+    {
+      "path": "assets/images/animal-park/screen-1.webp",
+      "bytes": 35384,
+      "sha256": "594ec2a70ba9a0b689c67a15f2eff6c4d2d4d5984994b257219dfa6ebeeb5259"
+    },
+    {
+      "path": "assets/images/animal-park/screen-5.webp",
+      "bytes": 28044,
+      "sha256": "90657d8c3492db9cd2e16b8ce95a532bfedb5461e0746a7e71dcbd8d340ab55b"
+    },
+    {
+      "path": "assets/images/animal-park/screen-6.webp",
+      "bytes": 20482,
+      "sha256": "43ec0643d46147c9e0a4a63554346a41f1e1b85ae86d5fff99e03682fe17ed96"
+    },
+    {
+      "path": "assets/images/animal-park/screen-8.webp",
+      "bytes": 21884,
+      "sha256": "ee239f215e11ddae3a222fac5de91450b481e5df1ba29dbc34ab3a5c5e87cce6"
     },
     {
       "path": "assets/images/automation-should-follow-product-risk-editorial-v5-768.webp",
