@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "322f978672a210037b08e8e1704c34cf185f3963edc97cc6c920795bf6d2c5e2",
+  "artifact_sha256": "7a1c6b4999e1afd2362417f3aaad1044d75c934327145d1ee464784ec9ab7f4f",
   "files": [
     {
       "path": ".nojekyll",
@@ -21,6 +21,16 @@
       "path": "apple-touch-icon.png",
       "bytes": 3335,
       "sha256": "e184d00bdf68354edffa339cccc298434d37244037af33cec30e37dda2a5f8a9"
+    },
+    {
+      "path": "assets/article-diagrams/agent-authority-gate-mobile-v6.svg",
+      "bytes": 55200,
+      "sha256": "171db48f78fccc78348d6440d98cb2e3aa4cad5ece7c20d0d62c7fc5140865cd"
+    },
+    {
+      "path": "assets/article-diagrams/agent-authority-gate-v6.svg",
+      "bytes": 54999,
+      "sha256": "ed192eff91b29908eecab0589ac490ea98cc9b2aafca4ed464db1a095af0a2ce"
     },
     {
       "path": "assets/article-diagrams/ai-evidence-boundary-mobile-v2.svg",
@@ -441,6 +451,21 @@
       "path": "assets/images/agnieszka-besz-v2.webp",
       "bytes": 9636,
       "sha256": "969e4777198f50c169d4471facc72e883e0c92bc8dc63638e2249d725914e5a0"
+    },
+    {
+      "path": "assets/images/ai-agents-write-the-code-i-own-done-editorial-v5-768.webp",
+      "bytes": 27392,
+      "sha256": "3f2e94c7d47a34de49e781daa8b01709f2c6ca4f013f886e92b34ce4abe81893"
+    },
+    {
+      "path": "assets/images/ai-agents-write-the-code-i-own-done-editorial-v5.webp",
+      "bytes": 72072,
+      "sha256": "c6e38bb080fa90295666209b749dfc21ab76e7f80873a5b8350fd62cb405ba89"
+    },
+    {
+      "path": "assets/images/ai-agents-write-the-code-i-own-done-og-v6.jpg",
+      "bytes": 77945,
+      "sha256": "536c24c6512f868bfd4bc9b6198fcfe638deea84f1a433f631719b81f04b484c"
     },
     {
       "path": "assets/images/ai-makes-building-easy-production-is-hard-editorial-v5-768.webp",
@@ -1019,8 +1044,8 @@
     },
     {
       "path": "feed.xml",
-      "bytes": 4835,
-      "sha256": "cb38dfef9019a0a02609d390af998229ac03e5077db3cc91e10770958ec69e0d"
+      "bytes": 5295,
+      "sha256": "960101bf7ae0303ad4ef72cd9dc9549db24a2fe3ed2d2a467f9f004035204ecc"
     },
     {
       "path": "icon-192.png",
@@ -1034,13 +1059,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 10780,
-      "sha256": "53bc4b6bbab5064c3745cc1024aa8b63d0e3d6b7853d917c7bb9d1070e9394d5"
+      "bytes": 10747,
+      "sha256": "2a5fd2333ba69756eca0d008a71681ce4905ce8437ac5447697d96e7e2c90af7"
     },
     {
       "path": "leadership.html",
       "bytes": 12048,
       "sha256": "b8e4e29d61bd87e6c0ab63cd37cbc39c4119f990d8b26ac40aeaa1b3d4869749"
+    },
+    {
+      "path": "posts/ai-agents-write-the-code-i-own-done.html",
+      "bytes": 16104,
+      "sha256": "96721e0c4c103c80cf1267d997102f7e49cccf4fb5dfa1a400533021786b7886"
     },
     {
       "path": "posts/ai-makes-building-easy-production-is-hard.html",
@@ -1109,8 +1139,8 @@
     },
     {
       "path": "projects/animal-park-management.html",
-      "bytes": 16395,
-      "sha256": "3ccb47e4d02bd879e2de8ebff2bd4b6937e83ad9c1a51339300c8e0c400b16f8"
+      "bytes": 16418,
+      "sha256": "55ec4d45ddd61516f10efdfdd07f771bd286fc8a964fb115b32f70595a468347"
     },
     {
       "path": "projects/animal-park-planning.html",
@@ -1159,13 +1189,13 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 2750,
-      "sha256": "6d45a6922c57f8be49e4bd030b961d75e9e1231a888ae300b396ff52be03f9f7"
+      "bytes": 2863,
+      "sha256": "1399ee6ae4ff20e8003287f4df60c336e07da7d07e668f25d39a4e47d383df84"
     },
     {
       "path": "writing.html",
-      "bytes": 14834,
-      "sha256": "fca337abb0d41127149986af92320fcff2a9efa24d633d42747c40c854cd232f"
+      "bytes": 15980,
+      "sha256": "14c2938a3e6860d3e1b704b541c9b5a5947ce692000c572b1b99dee34739bc7b"
     }
   ]
 }

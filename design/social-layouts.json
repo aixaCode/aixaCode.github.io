@@ -27,5 +27,8 @@
   },
   "automation-should-follow-product-risk": {
     "asset_version": "v6"
+  },
+  "ai-agents-write-the-code-i-own-done": {
+    "asset_version": "v6"
   }
 }

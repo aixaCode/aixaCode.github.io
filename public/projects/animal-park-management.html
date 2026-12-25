@@ -61,7 +61,7 @@
 </section>
 <section class="case-section" id="how-i-build">
 <h2>How I build it now</h2>
-<p>I run the game as a studio of one, with AI task sessions doing most of the implementation. One coordinator session holds the plan and starts a named worker for each outcome. No more than two outcomes are in progress at once, so I can still review everything that comes back.</p><p>Authority is written down, not implied. Workers may merge checked changes into the development branch and build a development Android version, because anything there can be reverted. Production deploys, store releases, version bumps and remote config changes still need my yes, every time.</p><p>Throughput changed quickly. After I set the pattern up in October 2026, pull requests went from #6 to #41 in three days. The harder question became what “done” means.</p>
+<p>I run the game as a studio of one, with AI task sessions doing most of the implementation. One coordinator session holds the plan and starts a named worker for each outcome. I keep the number of tasks in progress low, so everything that comes back can still be checked.</p><p>Authority is written down, not implied. New features and screens start with a plan I approve. After that, the coordinator decides everything up to the builds that only testers receive, because we can undo those. Each release to players needs one yes from me, on a summary of what is in it, how it was tested and how we would undo it.</p><p>Throughput changed quickly. After I set the pattern up, pull requests went from #6 to #41 in three days. The harder question became what “done” means.</p>
 </section>
 <section class="case-section" id="implementation">
 <h2>Implementation detail</h2>

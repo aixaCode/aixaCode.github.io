@@ -1,7 +1,7 @@
 {
-  "index.html": "2026-12-24",
+  "index.html": "2026-12-25",
   "about.html": "2026-12-23",
-  "writing.html": "2026-12-23",
+  "writing.html": "2026-12-25",
   "cv.html": "2026-12-23",
   "leadership.html": "2026-10-28",
   "posts/use-ai-to-find-evidence-not-score-engineers.html": "2026-10-05",
@@ -17,12 +17,13 @@
   "projects/index.html": "2026-12-24",
   "projects/unity-explorer.html": "2026-10-28",
   "projects/ai-personal-assistant.html": "2026-12-24",
-  "projects/animal-park-management.html": "2026-12-24",
+  "projects/animal-park-management.html": "2026-12-25",
   "projects/launcher.html": "2026-10-28",
   "projects/scaling-engineering-org.html": "2026-10-28",
   "posts/automation-should-follow-product-risk.html": "2026-11-21",
   "posts/what-becoming-a-mother-made-me-notice-about-leadership.html": "2026-12-22",
   "projects/animal-park-defold.html": "2026-12-24",
   "projects/animal-park-server.html": "2026-12-24",
-  "projects/animal-park-planning.html": "2026-12-24"
+  "projects/animal-park-planning.html": "2026-12-24",
+  "posts/ai-agents-write-the-code-i-own-done.html": "2026-12-25"
 }

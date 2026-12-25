@@ -1899,5 +1899,70 @@
         "s"
       ]
     ]
+  },
+  {
+    "folder": "article-diagrams",
+    "slug": "agent-authority-gate",
+    "title": "Work we can undo goes ahead. Players wait for one yes.",
+    "nodes": [
+      {
+        "id": "owner",
+        "label": "Owner",
+        "detail": "Goal + written rules",
+        "role": "human"
+      },
+      {
+        "id": "coord",
+        "label": "Coordinator",
+        "detail": "Plans and checks claims",
+        "role": "step"
+      },
+      {
+        "id": "worker",
+        "label": "Named worker",
+        "detail": "One task, own branch",
+        "role": "step"
+      },
+      {
+        "id": "checks",
+        "label": "Checks + review",
+        "detail": "Depth follows the risk",
+        "role": "step"
+      },
+      {
+        "id": "rev",
+        "label": "Can be undone",
+        "detail": "Goes ahead to test builds",
+        "role": "safe"
+      },
+      {
+        "id": "gate",
+        "label": "Reaches players",
+        "detail": "One yes per tested release",
+        "role": "key"
+      }
+    ],
+    "edges": [
+      [
+        "owner",
+        "coord"
+      ],
+      [
+        "coord",
+        "worker"
+      ],
+      [
+        "worker",
+        "checks"
+      ],
+      [
+        "checks",
+        "rev"
+      ],
+      [
+        "checks",
+        "gate"
+      ]
+    ]
   }
 ]
