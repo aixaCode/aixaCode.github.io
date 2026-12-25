@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A New Server for Animal Park - Agnieszka Besz</title><meta name="description" content="Replacing paid cloud services behind my mobile game with one Node.js service and PostgreSQL, while running the same game code in both places. Tested, with no players on it yet."><meta name="theme-color" content="#fff8f0"><link rel="icon" href="../favicon.ico" sizes="32x32"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest"><link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="canonical" href="https://besz.me/projects/animal-park-server.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Agnieszka Besz"><meta property="og:title" content="A New Server for Animal Park"><meta property="og:description" content="Replacing paid cloud services behind my mobile game with one Node.js service and PostgreSQL, while running the same game code in both places. Tested, with no players on it yet."><meta property="og:url" content="https://besz.me/projects/animal-park-server.html"><meta property="og:image" content="https://besz.me/assets/images/og-default-v4.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A New Server for Animal Park"><meta name="twitter:description" content="Replacing paid cloud services behind my mobile game with one Node.js service and PostgreSQL, while running the same game code in both places. Tested, with no players on it yet."><meta name="twitter:image" content="https://besz.me/assets/images/og-default-v4.jpg"><link rel="stylesheet" href="../assets/content.css?v=a513520e61"><link rel="stylesheet" href="../assets/site.css?v=f300770929"><script src="../assets/site.js?v=52b5215894" defer></script><link rel="alternate" type="application/rss+xml" title="Agnieszka Besz — essays" href="../feed.xml"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header" id="site-header"><div class="shell header-inner"><div class="identity"><a class="wordmark" href="../index.html" aria-label="aixaCode — Agnieszka Besz, home">aixa<em>Code</em></a><span class="identity-note">AGNIESZKA BESZ<br>ENGINEERING LEADER &amp; BUILDER</span></div><button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="../writing.html">Writing</a><a href="../projects/index.html" aria-current="page">Selected work</a><a href="../about.html">About</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></nav></div></header><main class="shell content-page" id="main">
+<section class="hero">
+<p class="eyebrow mono"> Case study</p>
+<h1>A New Server for Animal Park</h1>
+<p class="lead">I do not want my game to depend on a paid cloud service. I built one small server that runs the same game code as the current backend, so players can move without the rules changing. It is running and tested, and no players are on it yet.</p>
+<p class="stack">Node.js / PostgreSQL / file storage / WebSockets / Grafana / load and restore tests</p>
+<div aria-label="Project topics" class="topic-tags"><a href="index.html?filter=games">Games</a><a href="index.html?filter=platform">Platform</a></div>
+<div class="actions"><span class="meta">Running and tested. Live players still use the current backend.</span><a class="btn" href="animal-park-management.html">Animal Park</a><a class="btn" href="index.html">All projects</a></div>
+</section>
+<div class="case-layout">
+<div>
+<section class="case-section" id="why">
+<h2>Why leave something that works</h2>
+<p>Animal Park started on Firebase, and that was the right choice. It gave one person sign-in, a database, server code and crash reports without running a single machine.</p>
+<p>The bill grows with use, though, and the prices are somebody else’s decision. So the parts that cost money move to a server of mine: the server code, the database, the game settings and the files. Sign-in, crash reports and analytics are free, and they stay.</p>
+</section>
+<section class="case-section" id="how">
+<h2>One set of game code</h2>
+<figure class="article-figure sketch-flow-figure project-flow-figure">
+<h3 class="diagram-title">The same rules run in both places.</h3>
+<picture>
+<source media="(max-width: 640px)" srcset="../assets/project-diagrams/one-game-code-two-homes-mobile-v6.svg" width="650" height="891"/>
+<img alt="The same game code runs on the current cloud backend, where live players are, and on the new server, which stores its data in PostgreSQL." decoding="async" loading="lazy" src="../assets/project-diagrams/one-game-code-two-homes-v6.svg" width="1100" height="557"/>
+</picture>
+<figcaption>A fix to a game rule is written once and reaches both.</figcaption>
+</figure>
+<p>The obvious way was to rewrite the backend. That would have given me two versions of every rule for saves, clubs, chat and tournaments, and months of finding out where they differ.</p>
+<p>Instead, the new server runs the existing code unchanged: all 44 calls the game can make and both scheduled jobs. I replaced the layer underneath. The code still thinks it is talking to a document database, and PostgreSQL does the work.</p>
+</section>
+<section class="case-section" id="parts">
+<h2>What it is made of</h2>
+<table class="decision-table">
+<thead><tr><th>Part</th><th>What it does</th><th>Why this way</th></tr></thead>
+<tbody>
+<tr><td>One Node.js service</td><td data-label="What it does">Answers the game and runs the scheduled jobs.</td><td data-label="Why this way">It keeps no player data in memory between calls, so I can add a second copy.</td></tr>
+<tr><td>PostgreSQL</td><td data-label="What it does">Holds players, clubs, chat and tournaments.</td><td data-label="Why this way">One well-known database that I can back up, copy and look inside.</td></tr>
+<tr><td>Live updates</td><td data-label="What it does">Tell open games that something changed.</td><td data-label="Why this way">The database announces a change and the service passes it on. There is no extra message system to run.</td></tr>
+<tr><td>Dashboards and alerts</td><td data-label="What it does">Show errors, slow calls and refused saves.</td><td data-label="Why this way">I should hear about a problem before a player writes to me.</td></tr>
+</tbody>
+</table>
+</section>
+<section class="case-section" id="safe">
+<h2>Making it safe to switch</h2>
+<p>Two players can change the same club at the same moment. The service notices when data changed under a call and runs that call again, as the old database did. The tests use a real PostgreSQL, because a fake one would hide this kind of bug.</p>
+<p>In a load test on a PC, the service handled about 235 calls a second and 3,000 players starting the game together. That is a result from one machine, not a promise about launch day.</p>
+<p>I have tested restoring a backup, and I will repeat it with real data.</p>
+</section>
+<section class="case-section" id="decisions">
+<h2>Decisions that mattered</h2>
+<ul class="list-clean"><li><strong>Do not rewrite the rules.</strong> Moving house and redecorating at the same time makes it hard to tell what broke.</li><li><strong>Plan the way back before the move.</strong> Moving day is a written list of steps, including how to return. Players are never sent back until their newest progress has been copied back too.</li><li><strong>Keep what is free and good.</strong> The goal is to stop paying for things I can run well, not to own everything.</li><li><strong>Server first, engine second.</strong> <a href="animal-park-defold.html">The move to Defold</a> waits until this one is finished.</li></ul>
+</section>
+<section class="case-section" id="tradeoffs">
+<h2>What it costs me</h2>
+<p>I am now the person who gets woken up. Updates, backups, disk space and security patches used to be included in the price. I think it is worth it for this game, but it is work and it does not end after launch.</p>
+</section>
+<section class="case-section" id="now">
+<h2>Where it is now</h2>
+<p>The server is up and tested. Moving real players is a separate decision, and it has not been made yet.</p>
+</section>
+</div>
+<aside class="toc">
+<a href="#why">Why leave something that works</a>
+<a href="#how">One set of game code</a>
+<a href="#parts">What it is made of</a>
+<a href="#safe">Making it safe to switch</a>
+<a href="#decisions">Decisions that mattered</a>
+<a href="#tradeoffs">What it costs me</a>
+<a href="#now">Where it is now</a>
+</aside>
+</div>
+
+</main><footer class="site-footer shell" id="contact"><div class="footer-top"><div><div class="label">Say hello</div><h2>Got something to build, or a question about an essay? Write to me.</h2></div><a class="footer-email" href="mailto:aga@besz.me">aga@besz.me</a></div><div class="footer-bottom"><span>© 2026 Agnieszka Besz · aixaCode</span><div class="social-links"><a href="https://www.linkedin.com/in/agabesz">LinkedIn</a><a href="https://github.com/aixaCode">GitHub</a><a href="https://gbfactory.uk/">GB Factory</a><a href="../cv.html">CV</a></div></div></footer></body></html>

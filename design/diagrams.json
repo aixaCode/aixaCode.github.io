@@ -1497,8 +1497,413 @@
   },
   {
     "folder": "article-diagrams",
+    "slug": "decision-dependency",
+    "title": "Where do decisions wait?",
+    "nodes": [
+      {
+        "id": "many",
+        "label": "Everything is important",
+        "role": "input"
+      },
+      {
+        "id": "queue",
+        "label": "Decisions wait for the manager",
+        "role": "risk"
+      },
+      {
+        "id": "hidden",
+        "label": "The trade-off stays hidden",
+        "detail": "Delay, reduced quality or overtime",
+        "role": "step"
+      },
+      {
+        "id": "clear",
+        "label": "Clear outcome and trade-offs",
+        "role": "input"
+      },
+      {
+        "id": "team",
+        "label": "The team decides",
+        "role": "key"
+      },
+      {
+        "id": "exception",
+        "label": "The manager makes the calls only they can make",
+        "role": "human"
+      }
+    ],
+    "edges": [
+      [
+        "many",
+        "queue"
+      ],
+      [
+        "queue",
+        "hidden"
+      ],
+      [
+        "clear",
+        "team"
+      ],
+      [
+        "team",
+        "exception",
+        "optional"
+      ]
+    ],
+    "branch_prefix": [],
+    "branch_paths": [
+      [
+        "many",
+        "queue",
+        "hidden"
+      ],
+      [
+        "clear",
+        "team",
+        "exception"
+      ]
+    ],
+    "branch_labels": [
+      "Dependency",
+      "Clarity"
+    ],
+    "branch_desktop": true
+  },
+  {
+    "folder": "article-diagrams",
+    "slug": "step-in-or-observe",
+    "title": "Before stepping in",
+    "nodes": [
+      {
+        "id": "different",
+        "label": "Someone takes a different approach",
+        "role": "input"
+      },
+      {
+        "id": "check",
+        "label": "Three checks",
+        "detail": "Is the outcome at risk? / Is it hard to reverse? / Do I have context they cannot access?",
+        "role": "human"
+      },
+      {
+        "id": "observe",
+        "label": "No: keep observing",
+        "detail": "They finish the reasoning",
+        "role": "key"
+      },
+      {
+        "id": "step",
+        "label": "Yes: step in with purpose",
+        "role": "caution"
+      }
+    ],
+    "edges": [
+      [
+        "different",
+        "check"
+      ],
+      [
+        "check",
+        "observe"
+      ],
+      [
+        "check",
+        "step"
+      ]
+    ]
+  },
+  {
+    "folder": "article-diagrams",
+    "slug": "mistake-diagnosis",
+    "title": "Match the response to the cause",
+    "nodes": [
+      {
+        "id": "wrong",
+        "label": "What caused the mistake?",
+        "role": "human"
+      },
+      {
+        "id": "skill",
+        "label": "Skill gap",
+        "role": "step"
+      },
+      {
+        "id": "training",
+        "label": "Training or a runbook",
+        "role": "safe"
+      },
+      {
+        "id": "process",
+        "label": "Process gap",
+        "role": "step"
+      },
+      {
+        "id": "rule",
+        "label": "A visible rule",
+        "role": "safe"
+      },
+      {
+        "id": "language",
+        "label": "Confusing language",
+        "role": "step"
+      },
+      {
+        "id": "terms",
+        "label": "Shared terminology",
+        "role": "safe"
+      },
+      {
+        "id": "ready",
+        "label": "Called ready when it was not",
+        "role": "step"
+      },
+      {
+        "id": "talk",
+        "label": "A direct conversation",
+        "role": "safe"
+      }
+    ],
+    "edges": [
+      [
+        "wrong",
+        "skill"
+      ],
+      [
+        "skill",
+        "training"
+      ],
+      [
+        "wrong",
+        "process"
+      ],
+      [
+        "process",
+        "rule"
+      ],
+      [
+        "wrong",
+        "language"
+      ],
+      [
+        "language",
+        "terms"
+      ],
+      [
+        "wrong",
+        "ready"
+      ],
+      [
+        "ready",
+        "talk"
+      ]
+    ],
+    "branch_prefix": [
+      "wrong"
+    ],
+    "branch_paths": [
+      [
+        "skill",
+        "training"
+      ],
+      [
+        "process",
+        "rule"
+      ],
+      [
+        "language",
+        "terms"
+      ],
+      [
+        "ready",
+        "talk"
+      ]
+    ],
+    "branch_desktop": true
+  },
+  {
+    "folder": "project-diagrams",
+    "slug": "unity-to-defold-loop",
+    "title": "Convert, then compare.",
+    "nodes": [
+      {
+        "id": "u",
+        "label": "Unity project",
+        "role": "input",
+        "detail": "Layouts, art, levels"
+      },
+      {
+        "id": "t",
+        "label": "Conversion tools",
+        "role": "step",
+        "detail": "One command"
+      },
+      {
+        "id": "d",
+        "label": "Defold game",
+        "role": "key"
+      },
+      {
+        "id": "c",
+        "label": "Side by side",
+        "role": "human",
+        "detail": "Unity and Defold"
+      },
+      {
+        "id": "ok",
+        "label": "It matches",
+        "role": "safe",
+        "detail": "Signed off"
+      },
+      {
+        "id": "no",
+        "label": "It differs",
+        "role": "risk",
+        "detail": "Fix, compare again"
+      }
+    ],
+    "edges": [
+      [
+        "u",
+        "t"
+      ],
+      [
+        "t",
+        "d"
+      ],
+      [
+        "d",
+        "c"
+      ],
+      [
+        "c",
+        "ok"
+      ],
+      [
+        "c",
+        "no"
+      ]
+    ]
+  },
+  {
+    "folder": "project-diagrams",
+    "slug": "one-game-code-two-homes",
+    "title": "One set of rules, two places to run.",
+    "nodes": [
+      {
+        "id": "g",
+        "label": "Game code",
+        "role": "key",
+        "detail": "Saves, clubs, chat, tournaments"
+      },
+      {
+        "id": "f",
+        "label": "Current cloud backend",
+        "role": "step",
+        "detail": "Live players today"
+      },
+      {
+        "id": "s",
+        "label": "Our own server",
+        "role": "open",
+        "detail": "Tested, no players yet"
+      },
+      {
+        "id": "a",
+        "label": "Cloud database",
+        "role": "step"
+      },
+      {
+        "id": "p",
+        "label": "PostgreSQL + files",
+        "role": "safe"
+      }
+    ],
+    "edges": [
+      [
+        "g",
+        "f"
+      ],
+      [
+        "g",
+        "s"
+      ],
+      [
+        "f",
+        "a"
+      ],
+      [
+        "s",
+        "p"
+      ]
+    ]
+  },
+  {
+    "folder": "project-diagrams",
+    "slug": "plan-check-publish",
+    "title": "From a draft to the players.",
+    "nodes": [
+      {
+        "id": "d",
+        "label": "Draft",
+        "role": "input"
+      },
+      {
+        "id": "r",
+        "label": "Rule checks",
+        "role": "step",
+        "detail": "Dates, gifts, wording"
+      },
+      {
+        "id": "p",
+        "label": "Preview",
+        "role": "step",
+        "detail": "As a player sees it"
+      },
+      {
+        "id": "l",
+        "label": "Every change in one list",
+        "role": "step"
+      },
+      {
+        "id": "o",
+        "label": "I confirm",
+        "role": "human"
+      },
+      {
+        "id": "s",
+        "label": "Published",
+        "role": "safe",
+        "detail": "Old version kept"
+      }
+    ],
+    "edges": [
+      [
+        "d",
+        "r"
+      ],
+      [
+        "r",
+        "p"
+      ],
+      [
+        "p",
+        "l"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "o",
+        "s"
+      ]
+    ]
+  },
+  {
+    "folder": "article-diagrams",
     "slug": "agent-authority-gate",
-    "title": "Reversible work runs. Anything that reaches people waits for a yes.",
+    "title": "Work we can undo goes ahead. Players wait for one yes.",
     "nodes": [
       {
         "id": "owner",
@@ -1509,30 +1914,31 @@
       {
         "id": "coord",
         "label": "Coordinator",
-        "detail": "Plan, two outcomes max",
+        "detail": "Plans and checks claims",
         "role": "step"
       },
       {
         "id": "worker",
         "label": "Named worker",
-        "detail": "One outcome, own branch",
+        "detail": "One task, own branch",
         "role": "step"
       },
       {
         "id": "checks",
-        "label": "Checks + independent review",
+        "label": "Checks + review",
+        "detail": "Depth follows the risk",
         "role": "step"
       },
       {
         "id": "rev",
-        "label": "Reversible",
-        "detail": "Merge to development, dev build",
+        "label": "Can be undone",
+        "detail": "Goes ahead to test builds",
         "role": "safe"
       },
       {
         "id": "gate",
-        "label": "Reaches people",
-        "detail": "Release, store, production: owner's yes",
+        "label": "Reaches players",
+        "detail": "One yes per tested release",
         "role": "key"
       }
     ],

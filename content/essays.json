@@ -1,15 +1,21 @@
 [
   {
-    "description": "How I run my own game, my household assistant and client work through AI task sessions, and what that changed about authority, review and done.",
-    "published": "2026-10-28",
     "slug": "ai-agents-write-the-code-i-own-done",
-    "title": "AI Agents Write the Code. I Still Own What Done Means."
+    "title": "AI Agents Write the Code. I Still Own What Done Means.",
+    "description": "How I run my own game, my household assistant and client work through AI task sessions, and how my rules about approval, review and done changed along the way.",
+    "published": "2026-12-25"
   },
   {
     "slug": "ai-makes-building-easy-production-is-hard",
     "title": "AI Makes Building Easy. Production Is Hard.",
     "description": "AI makes code, specifications and demos cheaper to produce. Production still depends on review, testing, controlled authority and human ownership.",
     "published": "2026-08-10"
+  },
+  {
+    "slug": "automation-should-follow-product-risk",
+    "title": "Automation Should Follow the Product Risk",
+    "description": "Automation should protect the user journeys a product cannot afford to lose, not only the parts that are easiest to test.",
+    "published": "2026-11-21"
   },
   {
     "slug": "before-you-remove-code-review-name-the-risk",
@@ -37,7 +43,7 @@
   },
   {
     "slug": "prioritization-is-constraint-management",
-    "title": "Prioritization Is Constraint Management",
+    "title": "Prioritisation Is Constraint Management",
     "description": "Most teams have more good ideas than capacity. The job is to find the constraint holding the business back and put enough attention on it to make a difference.",
     "published": "2026-06-20"
   },
@@ -52,5 +58,11 @@
     "title": "Use AI to Find Evidence, Not Score Engineers",
     "description": "AI can help managers recover evidence and challenge their reasoning, but it should never score engineers or make employment decisions.",
     "published": "2026-09-01"
+  },
+  {
+    "slug": "what-becoming-a-mother-made-me-notice-about-leadership",
+    "title": "What Becoming a Mother Made Me Notice About Leadership",
+    "description": "Montessori asks the adult to prepare the environment, observe and step in with purpose. I think about leading teams and managers in the same way.",
+    "published": "2026-12-22"
   }
 ]

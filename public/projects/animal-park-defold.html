@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moving Animal Park from Unity to Defold - Agnieszka Besz</title><meta name="description" content="I am moving my live mobile game from Unity to Defold: a measured engine choice, tools that convert the Unity project, and side-by-side checks against the original. Not released yet."><meta name="theme-color" content="#fff8f0"><link rel="icon" href="../favicon.ico" sizes="32x32"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest"><link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="canonical" href="https://besz.me/projects/animal-park-defold.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Agnieszka Besz"><meta property="og:title" content="Moving Animal Park from Unity to Defold"><meta property="og:description" content="I am moving my live mobile game from Unity to Defold: a measured engine choice, tools that convert the Unity project, and side-by-side checks against the original. Not released yet."><meta property="og:url" content="https://besz.me/projects/animal-park-defold.html"><meta property="og:image" content="https://besz.me/assets/images/og-default-v4.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Moving Animal Park from Unity to Defold"><meta name="twitter:description" content="I am moving my live mobile game from Unity to Defold: a measured engine choice, tools that convert the Unity project, and side-by-side checks against the original. Not released yet."><meta name="twitter:image" content="https://besz.me/assets/images/og-default-v4.jpg"><link rel="stylesheet" href="../assets/content.css?v=0a67aff75d"><link rel="stylesheet" href="../assets/site.css?v=1ec0a0fb28"><script src="../assets/site.js?v=92b7fed369" defer></script><link rel="alternate" type="application/rss+xml" title="Agnieszka Besz — essays" href="../feed.xml"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header" id="site-header"><div class="shell header-inner"><div class="identity"><a class="wordmark" href="../index.html" aria-label="aixaCode — Agnieszka Besz, home">aixa<em>Code</em></a><span class="identity-note">AGNIESZKA BESZ<br>ENGINEERING LEADER &amp; BUILDER</span></div><button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="../writing.html">Writing</a><a href="../projects/index.html" aria-current="page">Selected work</a><a href="../about.html">About</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></nav></div></header><main class="shell content-page" id="main">
+<section class="hero">
+<p class="eyebrow mono"> Case study</p>
+<h1>Moving Animal Park from Unity to Defold</h1>
+<p class="lead">Animal Park should open quickly on a cheap phone. I built the same part of the game in two other engines, measured both against Unity and chose Defold. Now the whole game is being moved and checked against the original, screen by screen. Players still have the Unity version.</p>
+<p class="stack">Defold / Lua / Python conversion tools / Unity and C# as the reference / Android + iOS</p>
+<div aria-label="Project topics" class="topic-tags"><a href="index.html?filter=games">Games</a></div>
+<div class="actions"><span class="meta">In progress. The version in the stores is still the Unity one.</span><a class="btn" href="animal-park-management.html">Animal Park</a><a class="btn" href="index.html">All projects</a></div>
+</section>
+<div class="case-layout">
+<div>
+<section class="case-section" id="why">
+<h2>Why move a live game</h2>
+<p>Animal Park is a tile puzzle with a park to build. It does not need most of what Unity ships, but every player downloads it, waits for it to start and gives it memory. On a low-end phone that cost is easy to feel.</p>
+<p>Changing the engine under a live game is a big risk, and rewriting something that works is usually a bad idea. So I set the test first: build one part of the game in each candidate and measure it on a real, cheap phone.</p>
+</section>
+<section class="case-section" id="choice">
+<h2>How I chose</h2>
+<p>In November 2026 the same slice of the game went into Defold and into PixiJS, a web rendering library. I ran both against Unity on a Samsung Galaxy A13, taking turns between the builds, and used the middle result of three runs.</p>
+<table class="decision-table numbers">
+<thead><tr><th>Measured on a Galaxy A13</th><th>Unity</th><th>Defold</th><th>PixiJS</th></tr></thead>
+<tbody>
+<tr><td>Time to first frame</td><td data-label="Unity">1.15 s</td><td data-label="Defold">0.45 s</td><td data-label="PixiJS">1.48 s</td></tr>
+<tr><td>Peak memory</td><td data-label="Unity">361 MB</td><td data-label="Defold">65 MB</td><td data-label="PixiJS">306 MB</td></tr>
+<tr><td>App size</td><td data-label="Unity">116.5 MB</td><td data-label="Defold">18.2 MB</td><td data-label="PixiJS">36.4 MB</td></tr>
+<tr><td>Scrolling the park</td><td data-label="Unity">47 fps</td><td data-label="Defold">59 fps</td><td data-label="PixiJS">41 fps</td></tr>
+<tr><td>Scrolling the collection</td><td data-label="Unity">38 fps</td><td data-label="Defold">37 fps</td><td data-label="PixiJS">14 fps</td></tr>
+</tbody>
+</table>
+<p>Unity was the full game here and the other two were slices, so its start, size and memory were always going to look worse. The comparison between Defold and PixiJS was the fair one, and Defold won it clearly.</p>
+<p>A month later I measured a much more complete Defold version. The test build was 75 MB against 116.5 MB, loading took 9 seconds instead of 13, and levels ran at about 60 frames per second instead of 47. The park and some of the big windows were still slower than in Unity, so the port is not simply faster everywhere. These were test builds, so the final numbers will change.</p>
+</section>
+<section class="case-section" id="how">
+<h2>How the port works</h2>
+<figure class="article-figure sketch-flow-figure project-flow-figure">
+<h3 class="diagram-title">Convert what a tool can convert. Compare everything with the original.</h3>
+<picture>
+<source media="(max-width: 640px)" srcset="../assets/project-diagrams/unity-to-defold-loop-mobile-v6.svg" width="650" height="1117"/>
+<img alt="The Unity project goes through conversion tools into the Defold game. The same screen is compared side by side. A match is signed off and a difference is fixed and compared again." decoding="async" loading="lazy" src="../assets/project-diagrams/unity-to-defold-loop-v6.svg" width="1170" height="681"/>
+</picture>
+<figcaption>Unity stays the reference until the new version is released.</figcaption>
+</figure>
+<p>I did not want AI sessions redrawing hundreds of screens from screenshots. Tools read the Unity project and write layouts, art, levels and animations as Defold data. When something changes in Unity, one command brings it across.</p>
+<p>The game rules had to be rewritten from C# to Lua. Tests play all 951 levels to the end, and compare the rules and the shop with the original C# code.</p>
+</section>
+<section class="case-section" id="same">
+<h2>What “the same” means</h2>
+<figure class="product-shot"><img src="../assets/images/animal-park-defold/side-by-side.webp" alt="The Park Sign window twice, side by side, almost identical" width="1088" height="550" loading="lazy" decoding="async"/><figcaption>The same window in Unity on the left and Defold on the right.</figcaption></figure>
+<p>The game is split into 3,599 small things to check: a window, an animation, a button that must do nothing while something loads. An item counts only when it has been checked against Unity in the running game, on a phone or an emulator. Code that looks finished does not count.</p>
+<p>By 24 December, 1,580 items, or 43%, had passed. Almost all the rest is built and waiting for its check. I prefer that number to “nearly done”.</p>
+<figure class="game-shots"><ul><li><img src="../assets/images/animal-park-defold/park.webp" alt="The park in the Defold version, with coins, gems and the main menu" width="480" height="1070" loading="lazy" decoding="async"/></li><li><img src="../assets/images/animal-park-defold/blast.webp" alt="A puzzle level with several rockets going off at once" width="480" height="1070" loading="lazy" decoding="async"/></li><li><img src="../assets/images/animal-park-defold/anvil.webp" alt="An anvil falling through a column of tiles in a puzzle level" width="480" height="1070" loading="lazy" decoding="async"/></li><li><img src="../assets/images/animal-park-defold/win.webp" alt="The Expedition completed window with a monkey and a coin reward" width="480" height="1070" loading="lazy" decoding="async"/></li></ul><figcaption>The Defold version during testing.</figcaption></figure>
+</section>
+<section class="case-section" id="decisions">
+<h2>Decisions that mattered</h2>
+<ul class="list-clean"><li><strong>Players keep everything.</strong> The new version reads and writes the same save format as Unity. In December I tested updating over the old game on a virtual phone, and nothing was lost or paid out twice.</li><li><strong>The old game stays the source of truth.</strong> If the two versions disagree, Unity is right, unless it is a bug. A port is a bad moment to redesign things by accident.</li><li><strong>Slower stops the release.</strong> If a screen is more than 10% slower than in Unity on the test phone, it is fixed before players get it.</li><li><strong>One big change at a time.</strong> The Unity game moves to <a href="animal-park-server.html">its new server</a> first. The new engine comes after that.</li></ul>
+</section>
+<section class="case-section" id="now">
+<h2>Where it is now</h2>
+<p>What is left is mostly checking, speed on the slower screens and testing the release build on real phones. I will not call the move a success until players have updated without noticing.</p>
+</section>
+<section class="case-section" id="lessons">
+<h2>Lessons so far</h2>
+<ul><li>Two small prototypes and a cheap phone settled the engine question faster than any discussion would have.</li><li>AI sessions can port code quickly. Proving that a screen is the same takes longer, so the checking had to be designed first.</li><li>Counting only what was checked in the running game made progress look slow. It also made the number useful.</li></ul>
+</section>
+</div>
+<aside class="toc">
+<a href="#why">Why move a live game</a>
+<a href="#choice">How I chose</a>
+<a href="#how">How the port works</a>
+<a href="#same">What “the same” means</a>
+<a href="#decisions">Decisions that mattered</a>
+<a href="#now">Where it is now</a>
+<a href="#lessons">Lessons so far</a>
+</aside>
+</div>
+
+</main><footer class="site-footer shell" id="contact"><div class="footer-top"><div><div class="label">Say hello</div><h2>Got something to build, or a question about an essay? Write to me.</h2></div><a class="footer-email" href="mailto:aga@besz.me">aga@besz.me</a></div><div class="footer-bottom"><span>© 2026 Agnieszka Besz · aixaCode</span><div class="social-links"><a href="https://www.linkedin.com/in/agabesz">LinkedIn</a><a href="https://github.com/aixaCode">GitHub</a><a href="https://gbfactory.uk/">GB Factory</a><a href="../cv.html">CV</a></div></div></footer></body></html>

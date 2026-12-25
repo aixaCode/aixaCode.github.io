@@ -42,8 +42,8 @@ illustrations.
 
 Optional authoring tools are separate from the production build:
 
-- `pip install -r scripts/requirements-authoring.txt`, then
-  `python3 scripts/render-cv.py` regenerates the two-page PDF from the HTML CV.
+- `python3 scripts/render-cv.py` prints the HTML CV to PDF with an installed Chrome or
+  Edge; the print styles at the end of `site/assets/site.css` set its layout.
 - `npm ci`, then `npm run social-cards` renders the native SVG/JPEG share cards.
 - See `design/IMAGE_PROVENANCE.md` for image sources, the built-in generation
   prompt and exported variant paths. Keep originals outside public output.

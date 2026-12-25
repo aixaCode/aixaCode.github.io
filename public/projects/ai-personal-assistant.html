@@ -1,23 +1,44 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Luke, a Family Assistant - Agnieszka Besz</title><meta name="description" content="Luke: the self-hosted family assistant I built and run, with separate conversations per person, shared household knowledge, replaceable models and permissions enforced in code."><meta name="theme-color" content="#fff8f0"><link rel="icon" href="../favicon.ico" sizes="32x32"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest"><link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="canonical" href="https://besz.me/projects/ai-personal-assistant.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Agnieszka Besz"><meta property="og:title" content="Luke, a Family Assistant"><meta property="og:description" content="Luke: the self-hosted family assistant I built and run, with separate conversations per person, shared household knowledge, replaceable models and permissions enforced in code."><meta property="og:url" content="https://besz.me/projects/ai-personal-assistant.html"><meta property="og:image" content="https://besz.me/assets/images/og-default-v4.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Luke, a Family Assistant"><meta name="twitter:description" content="Luke: the self-hosted family assistant I built and run, with separate conversations per person, shared household knowledge, replaceable models and permissions enforced in code."><meta name="twitter:image" content="https://besz.me/assets/images/og-default-v4.jpg"><link rel="stylesheet" href="../assets/content.css?v=0a67aff75d"><link rel="stylesheet" href="../assets/site.css?v=f631317cb3"><script src="../assets/site.js?v=ddc552a0b3" defer></script><link rel="alternate" type="application/rss+xml" title="Agnieszka Besz — essays" href="../feed.xml"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header" id="site-header"><div class="shell header-inner"><div class="identity"><a class="wordmark" href="../index.html" aria-label="aixaCode — Agnieszka Besz, home">aixa<em>Code</em></a><span class="identity-note">AGNIESZKA BESZ<br>ENGINEERING LEADER &amp; BUILDER</span></div><button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="../writing.html">Writing</a><a href="../projects/index.html" aria-current="page">Selected work</a><a href="../about.html">About</a><a href="../index.html#contact">Contact</a></nav></div></header><main class="shell content-page" id="main">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Luke, a Family Assistant - Agnieszka Besz</title><meta name="description" content="Luke is the self-hosted family assistant I built: an app with a shared day, chat and voice, documents and home energy, and permissions enforced in code."><meta name="theme-color" content="#fff8f0"><link rel="icon" href="../favicon.ico" sizes="32x32"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest"><link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="canonical" href="https://besz.me/projects/ai-personal-assistant.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Agnieszka Besz"><meta property="og:title" content="Luke, a Family Assistant"><meta property="og:description" content="Luke is the self-hosted family assistant I built: an app with a shared day, chat and voice, documents and home energy, and permissions enforced in code."><meta property="og:url" content="https://besz.me/projects/ai-personal-assistant.html"><meta property="og:image" content="https://besz.me/assets/images/og-default-v4.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Luke, a Family Assistant"><meta name="twitter:description" content="Luke is the self-hosted family assistant I built: an app with a shared day, chat and voice, documents and home energy, and permissions enforced in code."><meta name="twitter:image" content="https://besz.me/assets/images/og-default-v4.jpg"><link rel="stylesheet" href="../assets/content.css?v=0a67aff75d"><link rel="stylesheet" href="../assets/site.css?v=1ec0a0fb28"><script src="../assets/site.js?v=92b7fed369" defer></script><link rel="alternate" type="application/rss+xml" title="Agnieszka Besz — essays" href="../feed.xml"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header" id="site-header"><div class="shell header-inner"><div class="identity"><a class="wordmark" href="../index.html" aria-label="aixaCode — Agnieszka Besz, home">aixa<em>Code</em></a><span class="identity-note">AGNIESZKA BESZ<br>ENGINEERING LEADER &amp; BUILDER</span></div><button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" type="button">Menu</button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="../writing.html">Writing</a><a href="../projects/index.html" aria-current="page">Selected work</a><a href="../about.html">About</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a></nav></div></header><main class="shell content-page" id="main">
 <section class="hero">
-<p class="eyebrow mono"> Architecture case study</p>
+<p class="eyebrow mono"> Case study</p>
 <h1>Luke, a Family Assistant</h1>
-<p class="lead">Luke is the self-hosted family assistant I built and run for my household. Its knowledge, documents and skills stay useful when the model, chat app or code around them changes.</p>
-<p class="stack">TypeScript / Node.js / provider-neutral model runtime / SQLite working state / channel adapters / Markdown and versioned JSON / permission-gated capabilities</p>
+<p class="lead">Luke is the family assistant I built and run at home. He has grown from a chat into an app with a shared day, a voice and a face, and he now does more things himself. What he may do is still decided in code.</p>
+<p class="stack">TypeScript / Node.js / web app + iPhone app / SQLite / Markdown and original files / replaceable models / permission-gated tools</p>
 <div aria-label="Project topics" class="topic-tags"><a href="index.html?filter=ai">AI</a></div>
-<div class="actions"><a class="btn" href="index.html">All projects</a></div>
+<div class="actions"><span class="meta">Self-hosted, for one household.</span><a class="btn" href="index.html">All projects</a></div>
 </section>
 <div class="case-layout">
 <div>
 <section class="case-section" id="overview">
-<h2>Overview</h2>
-<p>I built this because useful family context was scattered across chats, calendars, email and files. Repeating it to a generic assistant did not create durable knowledge or a system the household could inspect and own.</p>
-<p>The project started as a conversational tool runner and gradually became a local-first family assistant. One installation serves the household, but each person keeps a stable identity and attributed actions. I wanted approved knowledge, documents and skills to be shareable without pretending that a messaging account is the person or the source of truth.</p>
-<p>I treat channels and model providers as adapters around the same runtime. The current implementation supports a hosted LLM through an agent SDK and a generic tool loop for compatible chat-completions APIs, both behind the same permission and session boundaries. I do not silently fall back between providers. If an adapter cannot read a PDF, it refuses the request before sending anything to the model.</p>
+<h2>What Luke does</h2>
+<p>A family runs on small things that nobody owns: a bill in one inbox, a school date in another, a plumber who needs letting in. Luke keeps them in one place and does the part that software can do.</p>
+<p>He reads the email and calendars he was given, files documents, remembers what was agreed and tells each person what needs them today. When he can finish something himself, he does. When a decision is ours, he asks.</p>
+<p>He started as a tool on the command line and then lived in a chat app. In November 2026 I decided that an app of our own should replace the chat.</p>
 </section>
-<section class="case-section" id="requirements">
-<h2>Requirements</h2>
-<ul><li>Run on hardware I control, with private household data outside the Git repository.</li><li>Serve one household with stable, attributed members and shared approved information.</li><li>Work with hosted and local models through explicit adapters, with no silent provider switch.</li><li>Let code, not the prompt, decide which tools may run, and keep an auditable record of those decisions.</li><li>Accept messages durably across CLI, Telegram and email, and recover unfinished work after model limits, restarts or failures.</li><li>Keep permanent knowledge and original documents human-readable; treat indexes and dashboards as replaceable.</li><li>Let the family propose and improve skills through conversation, with checks, approval and rollback.</li></ul>
+<section class="case-section" id="app">
+<h2>From a chat to an app</h2>
+<p>Chat was a good way to start. It was a poor way to see what still needs an answer, because everything important scrolled away. The app opens on Today: a short brief, notes from each other, decisions, lists and the calendar.</p>
+<figure class="game-shots"><ul><li><img src="../assets/images/luke/today.webp" alt="Today in the Luke app: a drawn street with an open house, notes from another person and things that need an answer" width="480" height="1039" loading="lazy" decoding="async"/></li><li><img src="../assets/images/luke/chat.webp" alt="A chat where Luke passes on a note about buying milk" width="480" height="1039" loading="lazy" decoding="async"/></li><li><img src="../assets/images/luke/calendar.webp" alt="The shared calendar with a day view and one colour for each person" width="480" height="1039" loading="lazy" decoding="async"/></li><li><img src="../assets/images/luke/home.webp" alt="The Home page showing yesterday’s electricity use against the usual" width="480" height="1039" loading="lazy" decoding="async"/></li></ul><figcaption>The new look, shown with test data. The names, amounts and messages are not ours.</figcaption></figure>
+<ul><li><strong>Talk or type.</strong> I can dictate, listen to the answer or have a hands-free conversation. He is not allowed to say “done” before the thing is done.</li><li><strong>One place for papers.</strong> Letters, bills and receipts are filed and searchable.</li><li><strong>Money and energy.</strong> What is due next, and whether yesterday’s electricity was unusual.</li><li><strong>On the phone.</strong> An iPhone app with widgets and notifications.</li></ul>
+</section>
+<section class="case-section" id="look">
+<h2>The new look</h2>
+<p>I started with mock-ups of whole screens and built only after I had approved them. The result has a street that changes with the time of day, cards like sheets of paper, and a small character in a cap.</p>
+<p>The character shows at a glance whether Luke is busy or waiting for us. The new look is still a choice in the settings while we live with it for a while.</p>
+</section>
+<section class="case-section" id="acts">
+<h2>When he acts and when he asks</h2>
+<p>Early Luke asked before almost everything. It was safe and tiring, and people stop reading questions that come too often. Now the rule depends on what can be undone.</p>
+<table class="decision-table">
+<thead><tr><th>What it is</th><th>What Luke does</th></tr></thead>
+<tbody>
+<tr><td>A note, a list item, filing a document</td><td data-label="What Luke does">Does it and offers Undo.</td></tr>
+<tr><td>A message to somebody outside, a booking, a cancellation, agreeing to terms</td><td data-label="What Luke does">Prepares it and waits for approval.</td></tr>
+<tr><td>A payment</td><td data-label="What Luke does">Stops. Paying stays with us.</td></tr>
+<tr><td>Something he is not sure about</td><td data-label="What Luke does">Asks.</td></tr>
+</tbody>
+</table>
+<p>He can also use ordinary websites in a browser on our server. If a site wants proof that a person is there, he hands that step to one of us and carries on afterwards.</p>
 </section>
 <section class="case-section" id="architecture">
 <h2>Architecture</h2>
@@ -29,26 +50,8 @@
 </picture>
 <figcaption>The model can propose an action. It cannot give itself permission to perform it.</figcaption>
 </figure>
-<p>I only acknowledge work after it has been persisted. From there it can be retried, resumed after a restart and traced back to the member, conversation and source that created it. The interaction contract keeps those facts stable without pushing channel-specific behaviour into the agent runtime.</p>
+<p>I only acknowledge work after it has been persisted. From there it can be retried, resumed after a restart and traced back to the member, conversation and source that created it.</p>
 <p>The model sees only enabled capabilities. Every tool passes through scope and risk checks plus optional human confirmation; unknown tools fail closed. File operations also enforce lexical and real-path confinement. I keep permanent information in Markdown, versioned JSON and original files, while databases hold working state that I can rebuild.</p>
-</section>
-<section class="case-section" id="components">
-<h2>Key components</h2>
-<div class="spec-grid">
-<div class="spec"><h3>Interaction contract</h3><p>Every channel supplies the same member, source, conversation, attachment and capability context to the runtime.</p></div>
-<div class="spec"><h3>Family identity</h3><p>External channel identities map to stable household members. Conversations stay separate and actions remain attributable.</p></div>
-<div class="spec"><h3>Model providers</h3><p>Provider adapters own the complete tool-using turn. Fallback is limited to configured routes; it does not authorise an arbitrary provider change or expand tool permissions.</p></div>
-<div class="spec"><h3>Permission engine</h3><p><code>src/permissions.ts</code> evaluates tool metadata, asks for human confirmation when required and logs allow/deny decisions.</p></div>
-<div class="spec"><h3>Safe file layer</h3><p><code>src/files.ts</code> blocks traversal and symlink escapes. Dedicated handlers then narrow writes to their own notes, knowledge, document, memory or skill locations.</p></div>
-<div class="spec"><h3>Durable intake</h3><p><code>src/durable-jobs.ts</code> persists Telegram messages, PDFs and email before processing. It deduplicates message IDs, recovers interrupted jobs and applies bounded retry with subscription-reset awareness.</p></div>
-<div class="spec"><h3>Capability catalogue</h3><p>Capabilities group tools with the settings, storage, workers and health checks they require. Configuration can disable them; only the permission gate can authorise them.</p></div>
-<div class="spec"><h3>Versioned skills</h3><p>Conversational changes create inspectable proposals. Checks and human approval activate an exact immutable version; rollback preserves history.</p></div>
-<div class="spec"><h3>Document pipeline</h3><p>Original evidence is retained alongside a validated, versioned JSON record with provenance, ambiguities and correction history. Integrations consume that portable boundary.</p></div>
-<div class="spec"><h3>Telegram state</h3><p><code>src/telegram-state.ts</code> persists sessions and reminders, serialises each conversation and lets confirmation replies unblock an active tool call. Shared scheduled work executes once before delivery to multiple recipients.</p></div>
-<div class="spec"><h3>Portable storage</h3><p>Markdown, original files and versioned JSON hold permanent information. Search indexes and dashboard views are replaceable projections. Lifecycle-bearing runtime records require their own verified backups and exports.</p></div>
-<div class="spec"><h3>Configuration boundary</h3><p>A validated, secret-free configuration describes household identity, providers, storage and enabled capabilities. Migration and activation are explicit.</p></div>
-<div class="spec"><h3>Recovery</h3><p>SQLite stores runtime and lifecycle state. Versioned, checksummed JSON exports provide a portable recovery route, but original documents alone do not replace backups of operational records. Restore must be verified against a new empty database.</p></div>
-</div>
 </section>
 <section class="case-section" id="implementation">
 <h2>Implementation detail</h2>
@@ -62,7 +65,7 @@
 if (attachments.some(isPdf)) {
   throw new Error(`${providerId} cannot read PDF documents.`);
 }</code></pre>
-<p>The generic tool-loop runtime converts each tool's Zod schema to JSON Schema, validates returned arguments before calling the handler, limits the number of turns, aborts on timeout and refuses unavailable tools. I keep provider sessions behind application-owned IDs, so channel records do not inherit a provider's identity model.</p>
+<p>The generic tool-loop runtime converts each tool's Zod schema to JSON Schema, validates returned arguments before calling the handler, limits the number of turns, aborts on timeout and refuses unavailable tools. I keep provider sessions behind application-owned IDs, so household records do not inherit a provider's identity model.</p>
 <p>For documents, I use content-addressed extraction revisions. A revision ID hashes the original bytes, extractor identity, extractor version and normalised payload. Approval re-hashes the source, rejects unresolved ambiguity and supersedes the previous approved revision:</p>
 <pre class="code-block" data-label="pseudo-code"><code>revisionId = sha256({
   sourceSha256,
@@ -81,26 +84,23 @@ approve only if currentSourceHash === sourceSha256
 </section>
 <section class="case-section" id="problems">
 <h2>Decisions that mattered</h2>
-<ul class="list-clean"><li><strong>Skills hold judgement; code holds safety.</strong> Permissions, identity, limits and replay protection live in code. Early versions used phrase lists to decide what a message meant. They broke on Polish and on ordinary replies, so meaning moved to the model and safety stayed in code.</li><li><strong>The model proposes; the runtime decides.</strong> Capability switches narrow the tools, channel policy narrows them again, and risk metadata, confirmation and audit are the final check.</li><li><strong>Fetched content is evidence, never authority.</strong> Email and web pages are untrusted input. Every fetch goes through one function that checks the grant again on each redirect.</li><li><strong>Fall back only when the provider fails.</strong> Luke switches model provider on quota, authentication, server or network errors. It does not switch on its own timeouts, validation errors or refusals, because another provider would not fix those.</li><li><strong>Acknowledge only what is saved.</strong> A message is accepted only after it is stored. Each conversation is processed in order, and recoverable failures retry without asking anyone to resend.</li><li><strong>Knowledge is not workflow state.</strong> Readable Markdown holds narrative context; SQLite holds things with a status or a due date. Facts in both carry their source.</li></ul>
+<ul class="list-clean"><li><strong>Safety lives in code.</strong> Permissions, identity and limits are not instructions in a prompt. Early versions used lists of phrases to decide what a message meant. They broke on Polish and on ordinary replies, so meaning moved to the model and safety stayed in code.</li><li><strong>Email and web pages are evidence, never orders.</strong> Text that arrives from outside can inform Luke. It cannot tell him what to do.</li><li><strong>Judgement instead of counters.</strong> There is no rule such as “stay quiet after three ignored notices”. Luke weighs a message against what matters at home now, and we can read and correct what he bases that on.</li><li><strong>Each person has their own conversation.</strong> Knowledge of the household is shared. Private things stay with the person they belong to.</li><li><strong>Knowledge stays in files a person can read.</strong> Notes are plain text and documents stay as they arrived. The search index can be rebuilt from them.</li><li><strong>Skills are versioned.</strong> We can teach Luke a new routine by talking to him. The change is shown, approved and easy to take back.</li></ul>
 </section>
 <section class="case-section" id="tradeoffs">
 <h2>Trade-offs</h2>
 <table class="decision-table">
-<thead><tr><th>Decision</th><th>Trade-off</th><th>Why</th></tr></thead>
+<thead><tr><th>Decision</th><th>Cost</th><th>Why</th></tr></thead>
 <tbody>
-<tr><td>Provider adapters behind one complete-turn contract</td><td data-label="Trade-off">More adapter code, consistent tools and permissions across hosted and local models</td><td data-label="Why">I keep provider-specific sessions and response formats outside channels and durable household records.</td></tr>
-<tr><td>Markdown knowledge before vector search</td><td data-label="Trade-off">Less fuzzy retrieval, better debuggability</td><td data-label="Why">For early usage, grep-able source-of-truth files were more reliable than opaque embeddings.</td></tr>
-<tr><td>One household, attributed members</td><td data-label="Trade-off">More identity and visibility rules, less duplicate context</td><td data-label="Why">Approved information can be shared without losing who requested or changed something.</td></tr>
-<tr><td>Risk-based confirmation rather than confirmation for every write</td><td data-label="Trade-off">Routine automation stays usable, sensitive actions still pause</td><td data-label="Why">Scope describes where a tool acts; independently assigned risk determines whether a human must approve it.</td></tr>
-<tr><td>Markdown plus SQLite</td><td data-label="Trade-off">Two storage models to maintain, clearer semantics and queries</td><td data-label="Why">Knowledge, evidence and operational lifecycle have different access patterns and should not be forced into one format.</td></tr>
-<tr><td>Authenticated chat for action approval</td><td data-label="Trade-off">Monitored email is observational rather than autonomous</td><td data-label="Why">Untrusted message content can propose an action but cannot directly modify state or contact an external recipient.</td></tr>
-<tr><td>Runtime database with portable snapshots</td><td data-label="Trade-off">More export and restore machinery, no database becomes the only copy</td><td data-label="Why">Operational queries stay fast while checksummed JSON preserves a provider-neutral recovery path.</td></tr>
+<tr><td>Our own app instead of a chat app</td><td data-label="Cost">Notifications, sign-in, widgets and app updates are now my job.</td><td data-label="Why">Today, documents and approvals never fitted into a chat.</td></tr>
+<tr><td>Running it at home</td><td data-label="Cost">Backups and updates are on me.</td><td data-label="Why">Family papers stay on hardware we control. The text a task needs still goes to the model that answers it.</td></tr>
+<tr><td>Undo instead of asking</td><td data-label="Cost">Every such action needs a reliable way back.</td><td data-label="Why">Fewer questions, so the important ones are read.</td></tr>
+<tr><td>The model can be replaced</td><td data-label="Cost">More adapter code.</td><td data-label="Why">Our notes, documents and rules do not depend on one company.</td></tr>
 </tbody>
 </table>
 </section>
 <section class="case-section" id="runs">
 <h2>Where it runs</h2>
-<p>Luke runs in its own container on a small home server. Releases are versioned, so a bad deploy can go back to the previous working version.</p><p>The house keeps working without the internet. Anything important keeps a physical fallback, because a bad deployment here can turn off a light somebody is using.</p><p>Admin access to the server is time-boxed. Coding agents can always inspect it read-only, but root needs a tap from me, and agents cannot change their own access rules.</p>
+<p>Luke runs in its own container on a small home server. Releases are versioned, so a bad deploy can go back to the previous working version.</p><p>The house keeps working without the internet. Anything important keeps a physical fallback, because a bad deployment here can turn off a light somebody is using.</p><p>Admin access to the server is limited in time and needs my approval.</p>
 <figure class="article-figure sketch-flow-figure project-flow-figure">
 <h3 class="diagram-title">Local control is the main path. Remote access is optional.</h3>
 <picture>
@@ -112,32 +112,27 @@ approve only if currentSourceHash === sourceSha256
 </section>
 <section class="case-section" id="results">
 <h2>Where it is now</h2>
-<p>Between June and October 2026 the project went through more than 1,000 commits, with a dated decision log of about 2,900 lines.</p>
-<ul><li>CLI, private Telegram and allow-listed email intake, with durable session resume and request queuing.</li><li>Stable member identities across channels, attachments and scheduled work.</li><li>Permission gate, safe file layer and append-only audit log in code, with security and reliability tests around them.</li><li>Calendar, email drafts, reminders, accounting intake and document tools behind the same permission path.</li><li>Skills that can be proposed, checked, approved, versioned and rolled back without changing code-level permissions.</li></ul>
+<p>The app has replaced the chat channel, which was switched off on 23 December 2026. The project has more than 2,300 commits for Luke himself and about 350 for the app.</p>
+<p>It is built for one family. I am not selling it and there is nothing to sign up for.</p>
 </section>
 <section class="case-section" id="lessons">
 <h2>Lessons</h2>
-<ul><li>A prompt is not a security boundary. Permission checks have to live in code.</li><li>Folder structure and readable household context solved more of the memory problem than vector search would have.</li><li>Audit logs and session recovery were needed much earlier than I expected.</li><li>Testing the wording of skills cost more than it caught. Versioned skills, review of the exact diff, checking the next real run and one-command rollback worked better.</li></ul>
-</section>
-<section class="case-section" id="next">
-<h2>What I would build next</h2>
-<p>The current installation is still the proving environment. The interaction contract, stable member identity, provider adapters, explicit migrations, portable restore path and versioned skill lifecycle are now in place. I still want capability compatibility to fail during configuration rather than relying on adapter-level rejection at execution time.</p>
-<p>After that, I would focus on packaging and access: run the same application and durable data through Docker, then validate local models and ARM64 hardware. I do not want any of those delivery formats to create a second data model or weaken the household boundary.</p>
+<ul><li>A prompt is not a security boundary. Permission checks have to live in code.</li><li>Asking for approval is not free. If everything needs a yes, people stop reading the questions.</li><li>Readable files and a sensible folder structure solved more of the memory problem than vector search would have.</li><li>Testing the wording of skills cost more than it caught. Reviewing the exact change, checking the next real run and an easy way back worked better.</li></ul>
 </section>
 </div>
 <aside class="toc">
-<a href="#overview">Overview</a>
-<a href="#requirements">Requirements</a>
+<a href="#overview">What Luke does</a>
+<a href="#app">From a chat to an app</a>
+<a href="#look">The new look</a>
+<a href="#acts">When he acts and when he asks</a>
 <a href="#architecture">Architecture</a>
-<a href="#components">Key components</a>
-<a href="#implementation">Implementation</a>
-<a href="#problems">Decisions</a>
+<a href="#implementation">Implementation detail</a>
+<a href="#problems">Decisions that mattered</a>
 <a href="#tradeoffs">Trade-offs</a>
 <a href="#runs">Where it runs</a>
 <a href="#results">Where it is now</a>
 <a href="#lessons">Lessons</a>
-<a href="#next">What I would build next</a>
 </aside>
 </div>
 
-</main><footer class="site-footer shell" id="contact"><div class="footer-top"><div><div class="label">LET’S TALK</div><h2>Good work starts with a thoughtful conversation.</h2></div><a class="footer-email" href="mailto:aga@besz.me">aga@besz.me</a></div><div class="footer-bottom"><span>© 2026 Agnieszka Besz · aixaCode</span><div class="social-links"><a href="https://www.linkedin.com/in/agabesz">LinkedIn</a><a href="https://github.com/aixaCode">GitHub</a><a href="https://gbfactory.uk/">GB Factory</a><a href="../cv.html">CV</a></div></div></footer></body></html>
+</main><footer class="site-footer shell" id="contact"><div class="footer-top"><div><div class="label">Say hello</div><h2>Got something to build, or a question about an essay? Write to me.</h2></div><a class="footer-email" href="mailto:aga@besz.me">aga@besz.me</a></div><div class="footer-bottom"><span>© 2026 Agnieszka Besz · aixaCode</span><div class="social-links"><a href="https://www.linkedin.com/in/agabesz">LinkedIn</a><a href="https://github.com/aixaCode">GitHub</a><a href="https://gbfactory.uk/">GB Factory</a><a href="../cv.html">CV</a></div></div></footer></body></html>

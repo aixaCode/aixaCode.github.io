@@ -62,10 +62,6 @@ def page_metadata(page,essays,relative):
                     content=re.sub(r'\d+\s*MIN READ',f'{minutes} MIN READ',content)
                 return content
             page=re.sub(pattern,card,page,flags=re.S)
-        # Featured essay byline is a dedicated component.
-        if essay['slug']=='use-ai-to-find-evidence-not-score-engineers':
-            page=re.sub(r'(<(?:span|div)[^>]*>)10 minute read(</(?:span|div)>)',rf'\g<1>{minutes} min read\2',page)
-            if relative=='index.html':page=page.replace('10 minute read',f'{minutes} min read')
     for asset in ['site.css','content.css','site.js']:
         import hashlib
         digest=hashlib.sha256((ROOT/'site/assets'/asset).read_bytes()).hexdigest()[:10]

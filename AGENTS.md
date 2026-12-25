@@ -11,11 +11,11 @@ Read README.md and docs/AI_CONTEXT.md before changes. Preserve user-owned change
 
 Commands: `python3 scripts/build-site.py --check`; `python3 scripts/build-site.py`; preview with `python3 -m http.server 8080 --bind 127.0.0.1 --directory public`.
 
-Versioning uses the continuous-deployment profile: commit SHA plus artifact SHA-256. Keep secrets and host credentials out of source and output. Never execute repository-supplied code on the deployer host. User requires approval at every migration step; pushes and deployment are not part of source preparation.
+Versioning uses the continuous-deployment profile: commit SHA plus artifact SHA-256. Keep secrets and host credentials out of source and output. Never execute repository-supplied code on the deployer host. Every change that goes live on besz.me needs Aga's yes first; one yes to a preview covers pushing exactly that preview (see the besz-task-coordination skill in eng-management-workflow).
 
 ## Existing-repository exceptions
 
-The permanent besz.me publishing branch is develop; pushing reviewed rebuilt output there can deploy automatically. Main remains the legacy GitHub Pages site. Branch protection has not been configured; changes to GitHub settings need separate approval. The migration branch starts at main to avoid mixing unreconciled local writing changes. Recovered HTML is the initial source because the original generator was unavailable; shared templates and content extraction require a later behavior-preserving conversion. This is a documented intermediate baseline, not the final editing architecture.
+The permanent besz.me publishing branch is develop; pushing reviewed rebuilt output there can deploy automatically. Main remains the legacy GitHub Pages site. Branch protection has not been configured; changes to GitHub settings need separate approval. Recovered HTML is the initial source because the original generator was unavailable; shared templates and content extraction require a later behavior-preserving conversion. This is a documented intermediate baseline, not the final editing architecture.
 
 ## Editorial source map
 
@@ -24,7 +24,7 @@ The permanent besz.me publishing branch is develop; pushing reviewed rebuilt out
 - design/diagrams.json and scripts/render-diagrams.py: shared editable diagram source.
 - design/IMAGE_PROVENANCE.md: artwork provenance and generation prompt.
 - scripts/content-metadata.py: generated reading times, RSS, sitemap and cache hashes.
-- scripts/render-cv.py: PDF from the public HTML CV, optional pinned ReportLab authoring tool.
+- scripts/render-cv.py: PDF printed from the public HTML CV with an installed Chrome or Edge.
 - test/content-test.py: metadata/reference regression checks.
 
 Update the source hash in content/cv-pdf-source.sha256 only after regenerating and
