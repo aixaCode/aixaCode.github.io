@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "artifact_sha256": "7787756fe89a8f1342eadacc79e033f86f196d17e92ddf7d905351889a901898",
+  "artifact_sha256": "7a1c6b4999e1afd2362417f3aaad1044d75c934327145d1ee464784ec9ab7f4f",
   "files": [
     {
       "path": ".nojekyll",
@@ -1044,8 +1044,8 @@
     },
     {
       "path": "feed.xml",
-      "bytes": 5303,
-      "sha256": "44e95ae6967122be4a8da3b3d732fbab5736152a5839c5a50bb3abf44e059556"
+      "bytes": 5295,
+      "sha256": "960101bf7ae0303ad4ef72cd9dc9549db24a2fe3ed2d2a467f9f004035204ecc"
     },
     {
       "path": "icon-192.png",
@@ -1059,8 +1059,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 10755,
-      "sha256": "60658599058adbc067d01b9d21c5663883448c535383c5ac82132e91a7bb5608"
+      "bytes": 10747,
+      "sha256": "2a5fd2333ba69756eca0d008a71681ce4905ce8437ac5447697d96e7e2c90af7"
     },
     {
       "path": "leadership.html",
@@ -1069,8 +1069,8 @@
     },
     {
       "path": "posts/ai-agents-write-the-code-i-own-done.html",
-      "bytes": 14542,
-      "sha256": "2bfec8fd68d3724b7d4876d6aab9bb74e9e85ec37fd87a0e0cc564a7195eff90"
+      "bytes": 16104,
+      "sha256": "96721e0c4c103c80cf1267d997102f7e49cccf4fb5dfa1a400533021786b7886"
     },
     {
       "path": "posts/ai-makes-building-easy-production-is-hard.html",
@@ -1139,8 +1139,8 @@
     },
     {
       "path": "projects/animal-park-management.html",
-      "bytes": 16434,
-      "sha256": "a6a4d0bf48aeb219312baa97dd3330cd53d3faa549ae2774b89999a2f16290ab"
+      "bytes": 16418,
+      "sha256": "55ec4d45ddd61516f10efdfdd07f771bd286fc8a964fb115b32f70595a468347"
     },
     {
       "path": "projects/animal-park-planning.html",
@@ -1194,8 +1194,8 @@
     },
     {
       "path": "writing.html",
-      "bytes": 15988,
-      "sha256": "10ab93ab58ffcaad8ff605c0d37c285cd8426f2add67edb9f9901b5abe4662ad"
+      "bytes": 15980,
+      "sha256": "14c2938a3e6860d3e1b704b541c9b5a5947ce692000c572b1b99dee34739bc7b"
     }
   ]
 }
